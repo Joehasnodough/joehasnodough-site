@@ -47,7 +47,7 @@
    "likes" : {
       "instagram" : 81,
       "tiktok" : 101,
-      "youtube" : 210
+      "youtube" : 208
    },
    "rent" : {
       "amount" : 900,
@@ -130,7 +130,8 @@
             "type" : "good"
          },
          "text" : "70+ new followers at $10 each: Joe's bank passed $1,100 – the $900 rent is covered, three weeks early. Your vote (TikTok, kriperis64): \"start a music band\". Joe carried boxes for Novak (+$80), bought a dusty old guitar ($60), Leo joined on bucket drums. Now you pick Joe's big dream. Then Leo whispered: \"My grandpa played guitar too.\"",
-         "title" : "Rent paid – pick his dream"
+         "title" : "Rent paid – pick his dream",
+         "video" : "https://www.youtube.com/watch?v=XKCzjhlb-Xc"
       },
       {
          "date" : "29 Nov",
@@ -1158,17 +1159,24 @@
          "sub" : "Day 9 · your idea: start a band",
          "t" : "2026-11-28T19:00:00+01:00",
          "title" : "Used guitar"
+      },
+      {
+         "amt" : -0.5,
+         "kind" : "unlike",
+         "n" : 2,
+         "platform" : "youtube",
+         "t" : "2026-11-28T22:29:00+01:00"
       }
    ],
-   "updated" : "2026-11-28T21:54:00+01:00",
+   "updated" : "2026-11-28T22:29:00+01:00",
    "vote" : {
       "closes" : "2026-11-29T12:00:00+01:00",
       "day" : 9,
       "leader" : {
-         "at" : "2026-11-28T22:28:00+01:00",
+         "at" : "2026-11-28T22:29:00+01:00",
          "likes" : 1,
          "platform" : "youtube",
-         "text" : "First viewer!"
+         "text" : "Rent covered ✅ Now pick Joe's dream – comment ONE word: PORSCHE 🏎️ · LANDLORD 🏠 · ROCKSTAR 🎸. Most-liked comment by Sunday 12:00 CET wins. Follow = $10 · like = $0.25. Live bank: joehasnodough.com"
       },
       "options" : [
          {
