@@ -37,17 +37,17 @@
       "text" : "New faces soon – you decide who.",
       "title" : "Who's next?"
    },
-   "day" : 8,
+   "day" : 9,
    "followers" : {
-      "instagram" : 16,
-      "tiktok" : 67,
-      "youtube" : 74
+      "instagram" : 20,
+      "tiktok" : 70,
+      "youtube" : 75
    },
    "interim" : false,
    "likes" : {
-      "instagram" : 73,
-      "tiktok" : 97,
-      "youtube" : 200
+      "instagram" : 81,
+      "tiktok" : 101,
+      "youtube" : 210
    },
    "rent" : {
       "amount" : 900,
@@ -125,7 +125,17 @@
       {
          "date" : "28 Nov",
          "day" : 9,
-         "text" : "Drops at 7 PM CET with the result of your vote.",
+         "event" : {
+            "label" : "RENT COVERED",
+            "type" : "good"
+         },
+         "text" : "70+ new followers at $10 each: Joe's bank passed $1,100 – the $900 rent is covered, three weeks early. Your vote (TikTok, kriperis64): \"start a music band\". Joe carried boxes for Novak (+$80), bought a dusty old guitar ($60), Leo joined on bucket drums. Now you pick Joe's big dream. Then Leo whispered: \"My grandpa played guitar too.\"",
+         "title" : "Rent paid – pick his dream"
+      },
+      {
+         "date" : "29 Nov",
+         "day" : 10,
+         "text" : "Drops at 7 PM CET with Joe's new dream.",
          "upcoming" : true
       }
    ],
@@ -1082,38 +1092,101 @@
          "n" : 2,
          "platform" : "instagram",
          "t" : "2026-11-28T18:13:00+01:00"
+      },
+      {
+         "amt" : 10,
+         "kind" : "follow",
+         "n" : 1,
+         "platform" : "youtube",
+         "rate" : 10,
+         "t" : "2026-11-28T21:54:00+01:00"
+      },
+      {
+         "amt" : 2.5,
+         "kind" : "like",
+         "n" : 10,
+         "platform" : "youtube",
+         "t" : "2026-11-28T21:54:00+01:00"
+      },
+      {
+         "amt" : 30,
+         "kind" : "follow",
+         "n" : 3,
+         "platform" : "tiktok",
+         "rate" : 10,
+         "t" : "2026-11-28T21:54:00+01:00"
+      },
+      {
+         "amt" : 1,
+         "kind" : "like",
+         "n" : 4,
+         "platform" : "tiktok",
+         "t" : "2026-11-28T21:54:00+01:00"
+      },
+      {
+         "amt" : 40,
+         "kind" : "follow",
+         "n" : 4,
+         "platform" : "instagram",
+         "rate" : 10,
+         "t" : "2026-11-28T21:54:00+01:00"
+      },
+      {
+         "amt" : 2,
+         "kind" : "like",
+         "n" : 8,
+         "platform" : "instagram",
+         "t" : "2026-11-28T21:54:00+01:00"
+      },
+      {
+         "amt" : 80,
+         "kind" : "earn",
+         "sub" : "Day 9 · boxes for Novak",
+         "t" : "2026-11-28T19:00:00+01:00",
+         "title" : "Saturday job · Novak"
+      },
+      {
+         "amt" : -12,
+         "kind" : "cost",
+         "sub" : "Day 9 · living costs",
+         "t" : "2026-11-28T19:00:00+01:00",
+         "title" : "Food"
+      },
+      {
+         "amt" : -60,
+         "kind" : "cost",
+         "sub" : "Day 9 · your idea: start a band",
+         "t" : "2026-11-28T19:00:00+01:00",
+         "title" : "Used guitar"
       }
    ],
-   "updated" : "2026-11-28T18:13:00+01:00",
+   "updated" : "2026-11-28T21:54:00+01:00",
    "vote" : {
-      "closes" : "2026-11-28T12:00:00+01:00",
-      "day" : 8,
+      "closes" : "2026-11-29T12:00:00+01:00",
+      "day" : 9,
       "leader" : {
-         "at" : "2026-11-28T09:09:00+01:00",
-         "key" : "A",
-         "likes" : 0,
+         "at" : "2026-11-28T22:28:00+01:00",
+         "likes" : 1,
          "platform" : "youtube",
-         "text" : "A or B? ✉️ A) ask Novak for the letter · B) invest $100 (real prices decide Monday) · or YOUR idea (haircut? console?). Most-liked comment by 12:00 CET decides tomorrow. Follow = $5 · like = $0.25. Live bank: joehasno…"
+         "text" : "First viewer!"
       },
       "options" : [
          {
-            "key" : "A",
-            "note" : "He might say no",
-            "title" : "Ask Novak for the letter"
+            "key" : "PORSCHE",
+            "note" : "Big price · maybe a loan",
+            "title" : "A real sports car"
          },
          {
-            "key" : "B",
-            "note" : "Real stock prices decide on Monday · not financial advice",
-            "title" : "Invest $100"
+            "key" : "LANDLORD",
+            "note" : "Joe becomes the landlord",
+            "title" : "Buy a flat, collect rent"
+         },
+         {
+            "key" : "ROCKSTAR",
+            "note" : "Gear, gigs, fans",
+            "title" : "Make the bucket band real"
          }
       ],
-      "question" : "The letter is from Leo's grandpa. What does Joe do?",
-      "result" : {
-         "at" : "2026-11-28T12:08:00+01:00",
-         "likes" : 1,
-         "own" : true,
-         "platform" : "tiktok",
-         "text" : "start a music band"
-      }
+      "question" : "The rent is covered. What is Joe's big dream?"
    }
 }
