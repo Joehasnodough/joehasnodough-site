@@ -892,7 +892,7 @@ body:not(.ready) #h-day,body:not(.ready) #h-bal,body:not(.ready) .hm-rtxt,body:n
         (function hv(){const ms=end2-Date.now();if(ms<=0){$('h-vcd').textContent='Closed · result at 7 PM';return}
           const m=Math.floor(ms/6e4);$('h-vcd').textContent=`${Math.floor(m/60)}h ${pad(m%60)}m left`;setTimeout(hv,15000)})();
         if(!open2)$('h-vdesc').innerHTML='Voting is closed. The result happens in the next episode at <b>7 PM CET</b>.'}
-      if(latest){const c2=$('h-cover2');c2.src=cov(latest);c2.onerror=()=>c2.remove();
+      if(latest){const c2=$('h-cover2');c2.src=cov(latest).replace(/\.jpg$/,'-hd.jpg');c2.onerror=()=>{c2.onerror=()=>c2.remove();c2.src=cov(latest)};
         $('h-ep2-d').textContent=`LATEST · DAY ${latest.day} · ${latest.date||''}`;$('h-ep2-t').textContent=latest.title||'Day '+latest.day;$('h-ep2-p').textContent=latest.text||'';
         $('h-ep2').onclick=()=>{if(window.__joeEp)window.__joeEp(latest,$('h-ep2'));else location.hash='story'}}
     }catch(e){console.warn('home v2',e)}
