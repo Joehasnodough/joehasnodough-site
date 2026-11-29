@@ -28,7 +28,7 @@
 <body>
 <title>Joe Has No Dough Live</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@700;800&display=swap">
 <style>
 /* Layout: one narrow column like a banking app on a night-city ground; gold only where money moves. Single dark look on purpose (matches the videos). */
 :root{
@@ -416,6 +416,15 @@ main .hm-crowd b{text-shadow:none}
 .hm-jump .dot{width:9px;height:9px;border-radius:50%;background:#e5484d;box-shadow:0 0 0 0 rgba(229,72,77,.6);animation:jp 1.6s infinite}
 @keyframes jp{70%{box-shadow:0 0 0 8px rgba(229,72,77,0)}100%{box-shadow:0 0 0 0 rgba(229,72,77,0)}}
 .hm-jump b{font-size:18px}
+/* Bank als Börsen-Ticker (Entwurf C, 29.11.2026) */
+main .hm-money.tk{display:grid;gap:6px;background:#07090f;border:1px solid #1f2633;border-radius:24px;padding:18px 18px 14px;color:#e9edf5;box-shadow:0 24px 60px rgba(0,0,0,.6)}
+main .hm-money.tk::before{display:none}
+.tk-top{display:flex;justify-content:space-between;font:700 12px/1 "JetBrains Mono",ui-monospace,Menlo,monospace;color:#7d8799;letter-spacing:1px}.tk-top i{color:#2EE59D;font-style:normal}
+.tk-bal{font:800 clamp(38px,11vw,48px)/1.05 "JetBrains Mono",ui-monospace,Menlo,monospace;color:#e9edf5;letter-spacing:-.02em;margin-top:8px}
+.tk-d{font:800 14px/1.2 "JetBrains Mono",ui-monospace,Menlo,monospace;color:#2EE59D;min-height:17px}.tk-d.dn{color:#ff6b6b}
+.tk-chart{display:block;width:100%;height:150px;margin-top:6px}
+.tk-chart text{font:700 9px "JetBrains Mono",ui-monospace,Menlo,monospace;fill:#5b6578}
+.tk-foot{display:flex;justify-content:space-between;font:700 11px/1 "JetBrains Mono",ui-monospace,Menlo,monospace;color:#5b6578}
 /* Follower-Zahl: Box unter „Vote now“, beim Scrollen verwandelt sie sich in einen mitlaufenden Kreis oben rechts */
 main .hm-crowd{margin-top:14px;transition:opacity .3s,transform .3s}
 main .hm-crowd.gone{opacity:0;transform:scale(.6) translate(30%,-40%)}
@@ -498,11 +507,13 @@ main .hm-crowd.gone{opacity:0;transform:scale(.6) translate(30%,-40%)}
     <small>Joe is a fictional character. Nothing here is financial advice.</small>
   </section>
 
-  <a class="hm-money" href="#money" data-tab="home" aria-label="Open Joe's bank">
-    <span class="hm-top"><span class="bank-name"><b aria-hidden="true">J</b>JOE'S BANK</span><span class="live"><i aria-hidden="true"></i>Live</span></span>
-    <span class="hm-bal num" id="h-bal">$0.00</span>
-    <span class="hm-rent"><span class="hm-rbar"><i id="h-rbar"></i></span><span class="hm-rtxt"><b id="h-rpct">0%</b> of $900 rent · <span id="h-rdays">30</span> days left</span></span>
-    <span class="hm-go" aria-hidden="true">→</span>
+  <a class="hm-money tk" href="#money" data-tab="home" aria-label="Open Joe's bank">
+    <span class="tk-top"><span>JOE'S BANK · USD</span><i>● LIVE</i></span>
+    <span class="tk-bal num" id="h-bal">$0.00</span>
+    <span class="tk-d" id="h-delta"></span>
+    <svg class="tk-chart" id="h-chart" viewBox="0 0 320 150" preserveAspectRatio="none" aria-hidden="true"></svg>
+    <span class="tk-foot"><span id="h-chart-l">Day 1</span><span>today</span></span>
+    <span class="hm-rent" hidden><span class="hm-rbar"><i id="h-rbar"></i></span><span class="hm-rtxt"><b id="h-rpct">0%</b> <span id="h-rdays">30</span></span></span>
   </a>
   <p class="hm-desc" data-tab="home">Joe's real bank balance. Every follow, every like and every job he takes moves it – <b>live</b>.</p>
 
@@ -941,6 +952,24 @@ main .hm-crowd.gone{opacity:0;transform:scale(.6) translate(30%,-40%)}
     // ---- Startseite v2 ----
     try{
       let crowd=0;Object.keys(PLAT).forEach(k=>{crowd+=D.followers[k]||0});$('h-crowd').textContent=crowd.toLocaleString('en-US');$('crowd-fab-n').textContent=crowd.toLocaleString('en-US');
+      // Bank-Ticker: Verlauf je Tag aus den Buchungen, Veränderung seit der letzten Folge
+      try{const txs=[...D.tx].sort((x,y)=>x.t<y.t?-1:1);let run=0,anchor=null;const byDay=[];
+        txs.forEach(x=>{run+=x.amt||0;const k=dayKey(new Date(x.t));if(byDay.length&&byDay[byDay.length-1].k===k)byDay[byDay.length-1].v=run;else byDay.push({k,v:run});
+          if(latest&&x.sub&&new RegExp('^Day '+latest.day+'\\b').test(x.sub))anchor=run});
+        const now=bal;if(byDay.length)byDay[byDay.length-1].v=now;
+        if(anchor!=null&&latest){const dd=now-anchor,pc=anchor?dd/anchor*100:0;const de=$('h-delta');de.classList.toggle('dn',dd<0);
+          de.textContent=`${dd>=0?'▲ +':'▼ −'}${fmt(Math.abs(dd)).replace('−','')} (${dd>=0?'+':'−'}${Math.abs(pc).toFixed(1)}%) since Day ${latest.day}`}
+        const W=320,H=150,L=4,R=46,T=10,B=10,vals=byDay.map(q=>q.v),mx0=Math.max(...vals,rent)*1.12;
+        const step=[100,200,250,500,1000,2000,2500,5000].find(st=>mx0/st<=5)||Math.ceil(mx0/5/1000)*1000,mx=Math.ceil(mx0/step)*step;
+        const X=i=>L+(byDay.length>1?i/(byDay.length-1):1)*(W-L-R),Y=v=>T+(1-Math.max(0,v)/mx)*(H-T-B);
+        const kfmt=v=>v>=1000?'$'+(v/1000).toFixed(v%1000?1:0)+'K':'$'+v;let g='';
+        for(let v=0;v<=mx+1e-6;v+=step){g+=`<line x1="${L}" x2="${W-R+4}" y1="${Y(v)}" y2="${Y(v)}" stroke="#1a2130" stroke-width="1"/><text x="${W-2}" y="${Y(v)+3}" text-anchor="end">${kfmt(v)}</text>`}
+        g+=`<line x1="${L}" x2="${W-R+4}" y1="${Y(rent)}" y2="${Y(rent)}" stroke="#4a5568" stroke-width="1" stroke-dasharray="4 4"/><text x="${L+2}" y="${Y(rent)-4}" style="fill:#7d8799">RENT $${rent}</text>`;
+        const line=vals.map((v,i)=>`${X(i).toFixed(1)},${Y(v).toFixed(1)}`).join(' ');
+        g+=`<defs><linearGradient id="tkg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2EE59D" stop-opacity=".28"/><stop offset="1" stop-color="#2EE59D" stop-opacity="0"/></linearGradient></defs>`;
+        g+=`<polygon points="${X(0)},${H-B} ${line} ${X(vals.length-1)},${H-B}" fill="url(#tkg)"/><polyline points="${line}" fill="none" stroke="#2EE59D" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>`;
+        const lx=X(vals.length-1),ly=Y(vals[vals.length-1]);g+=`<circle cx="${lx}" cy="${ly}" r="7" fill="#2EE59D" opacity=".25"/><circle cx="${lx}" cy="${ly}" r="3.5" fill="#2EE59D"/>`;
+        $('h-chart').innerHTML=g;$('h-chart-l').textContent=`Day 1 · ${byDay.length} days`}catch(e){console.warn('ticker',e)}
       if(!window.__crowdWired){window.__crowdWired=1;const box=$('h-crowd-box'),fab=$('crowd-fab');
         const upd=()=>{const onHome=!box.hidden&&box.offsetParent!==null,past=onHome&&box.getBoundingClientRect().bottom<40;fab.classList.toggle('on',past);box.classList.toggle('gone',past)};
         addEventListener('scroll',upd,{passive:true});addEventListener('hashchange',()=>setTimeout(upd,50));upd()}
