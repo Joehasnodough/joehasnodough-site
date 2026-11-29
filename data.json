@@ -6,7 +6,7 @@
          "ring" : "#FFC94A",
          "role" : "Started with $0. You decide.",
          "since" : 1,
-         "v" : 1
+         "v" : 2
       },
       {
          "id" : "leo",
@@ -14,7 +14,7 @@
          "ring" : "#E5484D",
          "role" : "The kid who knows too much.",
          "since" : 2,
-         "v" : 1
+         "v" : 2
       },
       {
          "id" : "rivera",
@@ -22,7 +22,7 @@
          "ring" : "#7C5CFF",
          "role" : "Leo's mom. Fired Joe.",
          "since" : 3,
-         "v" : 2
+         "v" : 3
       },
       {
          "id" : "novak",
@@ -30,24 +30,24 @@
          "ring" : "#C9A24A",
          "role" : "The man in 4B. Keeps a promise.",
          "since" : 4,
-         "v" : 1
+         "v" : 2
       }
    ],
    "castNext" : {
       "text" : "New faces soon – you decide who.",
       "title" : "Who's next?"
    },
-   "day" : 9,
+   "day" : 10,
    "followers" : {
       "instagram" : 35,
-      "tiktok" : 80,
-      "youtube" : 151
+      "tiktok" : 81,
+      "youtube" : 144
    },
    "interim" : false,
    "likes" : {
-      "instagram" : 141,
-      "tiktok" : 111,
-      "youtube" : 304
+      "instagram" : 144,
+      "tiktok" : 113,
+      "youtube" : 298
    },
    "rent" : {
       "amount" : 900,
@@ -136,7 +136,18 @@
       {
          "date" : "29 Nov",
          "day" : 10,
-         "text" : "Drops at 7 PM CET with Joe's new dream.",
+         "event" : {
+            "label" : "GLOW-UP",
+            "type" : "good"
+         },
+         "text" : "Your 100-follower reward: nobody voted, so the rule picked the haircut (−$25) – meet the new Joe. Your dream for him (Instagram, 2 likes): \"Landlord plus rockstar\". At the bank: a small flat costs $150,000; to start, Joe needs about $10,000 and a steady income. He has neither – so the band is the plan. Leo brought his grandpa's old songbook. Then the landlord texted: \"We need to talk about your apartment.\"",
+         "title" : "Meet the new Joe",
+         "video" : "https://www.youtube.com/watch?v=EpzRi1skUDs"
+      },
+      {
+         "date" : "30 Nov",
+         "day" : 11,
+         "text" : "Drops at 7 PM CET with the result of your vote.",
          "upcoming" : true
       }
    ],
@@ -1412,42 +1423,74 @@
          "n" : 1,
          "platform" : "tiktok",
          "t" : "2026-11-29T18:09:00+01:00"
+      },
+      {
+         "amt" : -70,
+         "kind" : "unfollow",
+         "n" : 7,
+         "platform" : "youtube",
+         "t" : "2026-11-29T19:26:00+01:00"
+      },
+      {
+         "amt" : -1.5,
+         "kind" : "unlike",
+         "n" : 6,
+         "platform" : "youtube",
+         "t" : "2026-11-29T19:26:00+01:00"
+      },
+      {
+         "amt" : 10,
+         "kind" : "follow",
+         "n" : 1,
+         "platform" : "tiktok",
+         "rate" : 10,
+         "t" : "2026-11-29T19:26:00+01:00"
+      },
+      {
+         "amt" : 0.5,
+         "kind" : "like",
+         "n" : 2,
+         "platform" : "tiktok",
+         "t" : "2026-11-29T19:26:00+01:00"
+      },
+      {
+         "amt" : 0.75,
+         "kind" : "like",
+         "n" : 3,
+         "platform" : "instagram",
+         "t" : "2026-11-29T19:26:00+01:00"
+      },
+      {
+         "amt" : -25,
+         "kind" : "cost",
+         "sub" : "Day 10 · your 100-follower upgrade",
+         "t" : "2026-11-29T19:00:00+01:00",
+         "title" : "Haircut"
+      },
+      {
+         "amt" : -12,
+         "kind" : "cost",
+         "sub" : "Day 10 · living costs",
+         "t" : "2026-11-29T19:00:00+01:00",
+         "title" : "Food"
       }
    ],
-   "updated" : "2026-11-29T18:09:00+01:00",
+   "updated" : "2026-11-29T19:26:00+01:00",
    "vote" : {
-      "closes" : "2026-11-29T12:00:00+01:00",
-      "day" : 9,
-      "leader" : {
-         "at" : "2026-11-29T11:47:00+01:00",
-         "likes" : 2,
-         "platform" : "instagram",
-         "text" : "Landlord plus rockstar"
-      },
+      "closes" : "2026-11-30T12:00:00+01:00",
+      "day" : 10,
       "options" : [
          {
-            "key" : "PORSCHE",
-            "note" : "Big price · maybe a loan",
-            "title" : "A real sports car"
+            "key" : "PARK",
+            "note" : "Free · but risky",
+            "title" : "Play for tips in the park"
          },
          {
-            "key" : "LANDLORD",
-            "note" : "Joe becomes the landlord",
-            "title" : "Buy a flat, collect rent"
-         },
-         {
-            "key" : "ROCKSTAR",
-            "note" : "Gear, gigs, fans",
-            "title" : "Make the bucket band real"
+            "key" : "OPEN MIC",
+            "note" : "$50 to play · bigger crowd",
+            "title" : "Open mic night at a bar"
          }
       ],
-      "question" : "The rent is covered. What is Joe's big dream?",
-      "result" : {
-         "at" : "2026-11-29T12:00:00+01:00",
-         "likes" : 2,
-         "own" : true,
-         "platform" : "instagram",
-         "text" : "Landlord plus rockstar"
-      }
+      "question" : "Joe's first gig. Where does the band play?"
    }
 }
