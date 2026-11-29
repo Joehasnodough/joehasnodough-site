@@ -273,7 +273,7 @@ h1,h2,.q{font-family:var(--text);letter-spacing:-.02em}
 .hm-vote:hover .hm-abc i:nth-child(1){transform:translateY(-4px)}.hm-vote:hover .hm-abc i:nth-child(2){transform:translateY(-4px);transition-delay:.05s}.hm-vote:hover .hm-abc i:nth-child(3){transform:translateY(-4px);transition-delay:.1s}
 .hm-ep{background:#151b33;color:#fff;padding:0}
 .hm-ep img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .35s}
-.hm-ep::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,16,34,.75),transparent 45%)}
+.hm-ep::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,16,34,.95) 0%,rgba(11,16,34,.85) 42%,rgba(11,16,34,0) 70%)}
 .hm-ep-in{position:relative;z-index:1;display:grid;gap:4px;padding:16px}.hm-ep-in .hm-lab{color:var(--gold)}.hm-ep-in b{font:800 17px/1.15 var(--text)}
 .hm-ep .sy-play{z-index:1;width:48px;height:48px;margin:-24px 0 0 -24px}.hm-ep .sy-play svg{width:22px;height:22px}
 .hm-ep:hover img{transform:scale(1.05)}.hm-ep:hover .sy-play{transform:scale(1.1)}
@@ -286,6 +286,10 @@ h1,h2,.q{font-family:var(--text);letter-spacing:-.02em}
 @media (prefers-reduced-motion:reduce){.hm-tile,.hm-money,.hm-ep img,.hm-abc i,.hm-fbtns a{transition:none}}
 /* Vote: führender Kommentar / Ergebnis (22.11.) */
 .vt-quote{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;align-items:start;background:var(--app-tile);border-radius:20px;padding:16px}
+.vt-q-key.long{width:auto;min-width:52px;padding:0 12px;font-size:15px;letter-spacing:1px}
+/* lange Schlagwörter (PORSCHE, LANDLORD …): Spalte passt sich an, Schrift kleiner */
+.vt-opt.long{grid-template-columns:auto minmax(0,1fr) 24px}.vt-opt.long .k{font-size:14px;letter-spacing:1px;min-width:108px}
+.vt-quote.long{grid-template-columns:auto minmax(0,1fr)}
 .vt-q-key{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:var(--app-ink);color:var(--gold);font:800 26px/1 var(--text)}
 .vt-q-key.own{font-size:30px}
 .vt-q-body p{margin:0;font:600 17px/1.4 var(--text);color:var(--app-ink);letter-spacing:-.01em}
@@ -368,10 +372,14 @@ h1,h2,.q{font-family:var(--text);letter-spacing:-.02em}
 @media (min-width:640px){.tabbar{left:50%;right:auto;transform:translateX(-50%);width:min(560px,100%);bottom:16px;border:1px solid var(--line);border-radius:22px;padding-bottom:8px}}
 @media (max-width:420px){.plat .f{font-size:22px}.tier{grid-template-columns:repeat(2,minmax(0,1fr))}.rules{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.live i,.tx,.skeleton .bal,.skeleton .tx,[data-tab]:not([hidden]){animation:none}.meter i{transition:none}.feed{scroll-behavior:auto}}
+body:not(.ready) #h-day,body:not(.ready) #h-bal,body:not(.ready) .hm-rtxt,body:not(.ready) #h-cd,body:not(.ready) .hm-abc,body:not(.ready) #h-ep-t{visibility:hidden}
+.hm-bal,#h-day,.hm-rtxt,#h-cd{transition:opacity .3s}
+.hm-abc.words{flex-direction:column;gap:5px;bottom:14px}.hm-abc i.w{flex:none;height:26px;font-size:12px;letter-spacing:1px;border-radius:9px}
+.vt-q-likes.votes svg{display:none}
 </style>
 
 <main class="wrap">
-  <span class="draft" id="draft">Draft · interim numbers</span>
+  <span class="draft" id="draft" hidden>Draft · interim numbers</span>
 
   <header class="hero" data-tab="money stats vote story">
     <img class="avatar" src="joe.jpg" alt="Joe, a cartoon guy with curly hair in a dark hoodie" width="84" height="84">
@@ -399,7 +407,7 @@ h1,h2,.q{font-family:var(--text);letter-spacing:-.02em}
       <span class="hm-lab">Vote</span>
       <b class="num" id="h-cd">--:--</b>
       <small id="h-cd-l">left to decide</small>
-      <span class="hm-abc" aria-hidden="true"><i>A</i><i>B</i><i>C</i></span>
+      <span class="hm-abc" id="h-abc" aria-hidden="true"><i>A</i><i>B</i><i>C</i></span>
     </a>
     <a class="hm-tile hm-ep" id="h-latest" href="#story">
       <img id="h-cover" alt="" loading="lazy">
@@ -731,18 +739,22 @@ h1,h2,.q{font-family:var(--text);letter-spacing:-.02em}
       $('vt-own').addEventListener('click',e=>openSheet('',e.currentTarget))}
     // leading comment while open, result after the countdown
     const PN={youtube:'YouTube',instagram:'Instagram',tiktok:'TikTok'};
-    const closed=Date.now()>=end,VR=V.result,Ld=V.leader,show=closed?(VR||Ld):Ld,isRes=closed&&!!VR;
+    const closed=Date.now()>=end,VR=V.result;let Ld=V.leader;
+    // V.tally = {KEY: Stimmen} über YouTube, Instagram und TikTok (von Claude gezählt, nur gültige Stimmen)
+    if(V.tally&&!VR){const ks=Object.keys(V.tally).sort((a,b)=>V.tally[b]-V.tally[a]);const top=ks[0];
+      if(V.tally[top]>0)Ld={key:top,text:ks.map(k=>`${k} ${V.tally[k]}`).join(' · '),at:V.tally_at,votes:V.tally[top],platform:'all'}}
+    const show=closed?(VR||Ld):Ld,isRes=closed&&!!VR;
     const lp=$('vt-lead');lp.classList.toggle('none',!show);lp.classList.toggle('win',isRes);lp.classList.toggle('wait',closed&&!VR);
     if(show){$('lead-h').textContent=isRes?`Result · Day ${V.day}`:closed?'Votes are being counted':'Leading right now';
       $('lead-at').textContent=isRes?'Winner':(show.at?'As of '+timeOf(new Date(show.at)):'');
-      $('lead-key').textContent=show.key||(show.own?'★':'“');$('lead-key').classList.toggle('own',!show.key);
+      $('lead-key').textContent=show.key||(show.own?'★':'“');$('lead-key').classList.toggle('own',!show.key);$('lead-key').classList.toggle('long',!!show.key&&show.key.length>2);$('lead-card').classList.toggle('long',!!show.key&&show.key.length>2);
       const opt=show.key&&V.options.find(o=>o.key===show.key);
       $('lead-text').textContent=show.text||(opt?opt.title:'');
       const pl=$('lead-plat');pl.textContent=PN[show.platform]||'';pl.className='vt-q-plat '+(show.platform||'');pl.hidden=!PN[show.platform];
-      $('lead-likes').textContent=(show.likes||0).toLocaleString('en-US');
-      $('lead-note').textContent=isRes?`Day ${V.day+1} shows what happens · drops at ${hm(next)} CET`:closed?`Last leader on ${PN[show.platform]||'YouTube'}. We count Instagram and TikTok too, the result follows before ${hm(next)}.`:`Most-liked comment on ${PN[show.platform]||'YouTube'} so far. Instagram and TikTok count too.`}
+      $('lead-likes').textContent=show.votes?`${show.votes} votes`:(show.likes||0).toLocaleString('en-US');$('lead-likes').parentNode.classList.toggle('votes',!!show.votes);
+      $('lead-note').textContent=isRes?`Day ${V.day+1} shows what happens · drops at ${hm(next)} CET`:closed?`Last leader on ${PN[show.platform]||'YouTube'}. We count Instagram and TikTok too, the result follows before ${hm(next)}.`:show.votes?'Valid votes on YouTube, Instagram and TikTok. All likes equal? Most votes wins.':`Most-liked comment on ${PN[show.platform]||'YouTube'} so far. Instagram and TikTok count too.`}
     const leadKey=show&&show.key;
-    const opts=$('opts');opts.innerHTML='';V.options.forEach(o=>{const b=el('button','vt-opt'+(leadKey===o.key?(isRes?' won':' lead'):''),`<span class="k">${esc(o.key)}</span><span class="vt-txt"><b>${esc(o.title)}</b><small>${esc(o.note||'')}</small></span><span class="vt-arrow" aria-hidden="true">→</span>`);
+    const opts=$('opts');opts.innerHTML='';V.options.forEach(o=>{const b=el('button','vt-opt'+(o.key.length>2?' long':'')+(leadKey===o.key?(isRes?' won':' lead'):''),`<span class="k">${esc(o.key)}</span><span class="vt-txt"><b>${esc(o.title)}</b><small>${esc(o.note||'')}</small></span><span class="vt-arrow" aria-hidden="true">→</span>`);
       b.type='button';b.addEventListener('click',()=>openSheet(o.key,b));opts.append(b)});
 
     // story
@@ -777,6 +789,9 @@ h1,h2,.q{font-family:var(--text);letter-spacing:-.02em}
     // home
     $('h-day').textContent='DAY '+D.day;$('h-rate').textContent='$'+curRate;$('h-bal').textContent=fmt(bal);
     const rp=Math.min(1,saved/rent);$('h-rpct').textContent=Math.round(rp*100)+'%';$('h-rdays').textContent=daysLeft;
+    if(saved>=rent){const rt=document.querySelector('.hm-rtxt');rt.innerHTML=`<b>Rent $${rent} covered ✓</b>`}
+    if(D.vote&&D.vote.options){const ab=$('h-abc');ab.innerHTML='';ab.classList.toggle('words',D.vote.options.some(o=>o.key.length>2));D.vote.options.slice(0,3).forEach(o=>{const i=document.createElement('i');i.textContent=o.key;if(o.key.length>2)i.className='w';ab.append(i)})}
+    document.body.classList.add('ready');
     requestAnimationFrame(()=>{$('h-rbar').style.width=(rp*100)+'%'});
     const latest=[...D.story].reverse().find(s=>!s.upcoming);
     if(latest){const hc=$('h-cover');hc.src=cov(latest);hc.onerror=()=>hc.remove();$('h-ep-t').textContent=latest.title||'Day '+latest.day;
