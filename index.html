@@ -388,6 +388,15 @@ body:not(.ready) #h-day,body:not(.ready) #h-bal,body:not(.ready) .hm-rtxt,body:n
 .hm-about li i{font:800 12px/1 var(--text);font-style:normal;letter-spacing:1px;height:36px;border-radius:12px;display:grid;place-items:center;background:var(--app-ink);color:var(--gold)}
 .hm-about li span{font:500 14px/1.45 var(--text);color:var(--app-muted)}.hm-about li span b{color:var(--app-ink);font-weight:800}
 .hm-about small{font:500 12px/1.4 var(--text);color:var(--app-muted);text-align:center}
+/* Bank-Widget dunkel mit Gold (Unterschied zur hellen Beschreibung), mehr Luft zwischen den Kapiteln */
+.hm-money{background:linear-gradient(150deg,#1d2a55 0%,#121a38 55%,#0b1128 100%);color:#fff;border:1px solid rgba(255,201,74,.35)}
+.hm-money .bank-name{color:#fff}.hm-money .bank-name b{background:var(--gold);color:#1a1408}
+.hm-money .hm-bal{color:var(--gold)}
+.hm-money .hm-rbar{background:rgba(255,255,255,.14)}
+.hm-money .hm-rtxt{color:rgba(255,255,255,.7)}.hm-money .hm-rtxt b{color:var(--gold)}
+.hm-money .hm-go{background:var(--gold);color:#1a1408}
+.hm-about,.hm-crowd,.hm-money,.hm-v2,.hm-ep2,.hm-follow2{margin-top:22px}
+.hm-desc{margin-top:2px}
 .hm-banner{position:relative;width:100%;margin-bottom:6px}
 .hm-banner img{display:block;width:100%;height:auto;border-radius:24px;box-shadow:0 18px 50px rgba(0,0,0,.5),0 0 0 1px rgba(255,201,74,.25)}
 .hm-banner .hm-day{bottom:-12px}
@@ -442,8 +451,6 @@ body:not(.ready) #h-day,body:not(.ready) #h-bal,body:not(.ready) .hm-rtxt,body:n
     <div class="hm-banner"><img src="banner.jpg" alt="Joe Has No Dough – you control his life" width="1200" height="454"><span class="hm-day" id="h-day">DAY 1</span></div>
     <h1 class="sr">Joe Has No Dough</h1>
   </header>
-
-  <div class="hm-crowd" data-tab="home"><b id="h-crowd">–</b><span>people control<br>Joe right now</span></div>
   <section class="hm-about" data-tab="home" aria-labelledby="ab-h">
     <span class="tag">THE STORY</span>
     <h2 id="ab-h">Joe started with <b>$0</b>.<br>You control his life.</h2>
@@ -457,6 +464,8 @@ body:not(.ready) #h-day,body:not(.ready) #h-bal,body:not(.ready) .hm-rtxt,body:n
     </ul>
     <small>Joe is a fictional character. Nothing here is financial advice.</small>
   </section>
+
+  <div class="hm-crowd" data-tab="home"><b id="h-crowd">–</b><span>people control<br>Joe right now</span></div>
 
   <a class="hm-money" href="#money" data-tab="home" aria-label="Open Joe's bank">
     <span class="hm-top"><span class="bank-name"><b aria-hidden="true">J</b>JOE'S BANK</span><span class="live"><i aria-hidden="true"></i>Live</span></span>
