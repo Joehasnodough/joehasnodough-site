@@ -398,6 +398,25 @@ body:not(.ready) #h-day,body:not(.ready) #h-bal,body:not(.ready) .hm-rtxt,body:n
 .hm-money .hm-rtxt{color:rgba(255,255,255,.7)}.hm-money .hm-rtxt b{color:var(--gold)}
 .hm-money .hm-go{background:var(--gold);color:#1a1408}
 .hm-about,.hm-crowd,.hm-money,.hm-v2,.hm-ep2,.hm-follow2{margin-top:22px}
+/* Feinschliff 29.11.: Bank ohne Gold (neutral weiß), Abstimmung dunkel mit Gold-Akzenten, Follower-Box ruhiger, Sprung-Knopf oben */
+.hm-money .hm-bal{color:#fff}
+.hm-money .bank-name b{background:#fff;color:#111}
+.hm-money .hm-go{background:#fff;color:#111}
+.hm-v2{background:linear-gradient(160deg,#1a2348 0%,#111833 100%);color:#fff;border:1px solid rgba(255,201,74,.45)}
+.hm-v2 .lab{color:var(--gold)}
+.hm-v2 .cd{background:var(--gold);color:#1a1408}
+.hm-v2 h2{color:#fff}
+.hm-v2 button{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12)}
+.hm-v2 button.lead{outline:none;border:2px solid var(--gold);background:rgba(255,201,74,.12)}
+.hm-v2 .own{color:var(--gold)}
+.hm-crowd{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1)}
+.hm-crowd b{text-shadow:none}
+.hm-about li{padding:10px 12px}.hm-about li span{font-size:15px}
+.hm-jump{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:22px;padding:12px 18px;border-radius:999px;background:var(--gold);color:#1a1408;text-decoration:none;font:800 15px/1 var(--text);box-shadow:0 12px 30px rgba(255,201,74,.25)}
+.hm-jump .dot{width:9px;height:9px;border-radius:50%;background:#e5484d;box-shadow:0 0 0 0 rgba(229,72,77,.6);animation:jp 1.6s infinite}
+@keyframes jp{70%{box-shadow:0 0 0 8px rgba(229,72,77,0)}100%{box-shadow:0 0 0 0 rgba(229,72,77,0)}}
+.hm-jump b{font-size:18px}
+@media (prefers-reduced-motion:reduce){.hm-jump .dot{animation:none}}
 .hm-desc{margin-top:2px}
 .hm-banner{position:relative;width:100%;margin-bottom:6px}
 .hm-banner img{display:block;width:100%;height:auto;border-radius:24px;box-shadow:0 18px 50px rgba(0,0,0,.5),0 0 0 1px rgba(255,201,74,.25)}
@@ -453,16 +472,16 @@ body:not(.ready) #h-day,body:not(.ready) #h-bal,body:not(.ready) .hm-rtxt,body:n
     <div class="hm-banner"><img src="banner.jpg" alt="Joe Has No Dough – you control his life" width="1200" height="454"><span class="hm-day" id="h-day">DAY 1</span></div>
     <h1 class="sr">Joe Has No Dough</h1>
   </header>
+  <a class="hm-jump" data-tab="home" href="#h-vote" id="h-jump"><span class="dot" aria-hidden="true"></span><span id="h-jump-t">Vote now</span><b aria-hidden="true">↓</b></a>
   <section class="hm-about" data-tab="home" aria-labelledby="ab-h">
     <span class="tag">THE STORY</span>
     <h2 id="ab-h">Joe started with <b>$0</b>.<br>You control his life.</h2>
-    <p>Joe is a normal guy in a normal city. No job, an empty fridge – and rent due in 30 days. So he handed the controls to you.</p>
+    <p>No job, an empty fridge, rent due in 30 days – so Joe handed the controls to you.</p>
     <ul>
-      <li><i>FOLLOW</i><span><b>You are his income.</b> Every new follower pays Joe <b id="h-rate2">$10</b> – more at 1K and 10K followers.</span></li>
-      <li><i>LIKE</i><span><b>Every like counts.</b> Each like on an episode pays Joe <b>$0.25</b>.</span></li>
-      <li><i>COMMENT</i><span><b>You are his brain.</b> Comment ONE word under the newest episode. The most-liked comment on YouTube, TikTok or Instagram by <b>12:00 CET</b> decides what Joe does next – his job, his money, his dreams.</span></li>
-      <li><i>LIVE</i><span><b>Every number is real.</b> Counted from your follows and likes. Joe's investments run in his own fictional market, moved by your activity.</span></li>
-      <li><i>7 PM</i><span><b>New episode every day at 7 PM CET.</b> Every Sunday at 8 PM: the full week recap on YouTube.</span></li>
+      <li><i>FOLLOW</i><span><b id="h-rate2">$10</b> for Joe per new follower.</span></li>
+      <li><i>LIKE</i><span><b>$0.25</b> for Joe per like.</span></li>
+      <li><i>COMMENT</i><span>One word. <b>Top comment by 12:00 CET</b> decides.</span></li>
+      <li><i>7 PM</i><span><b>New episode daily</b> · Sunday recap on YouTube.</span></li>
     </ul>
     <small>Joe is a fictional character. Nothing here is financial advice.</small>
   </section>
@@ -926,8 +945,9 @@ body:not(.ready) #h-day,body:not(.ready) #h-bal,body:not(.ready) .hm-rtxt,body:n
           b.innerHTML=`<span class="k">${esc(o.key)}</span><small>${esc(o.title)}</small><span class="n">${T2[o.key]!=null?T2[o.key]+' votes':'Vote →'}</span>`;
           b.addEventListener('click',()=>{if(window.__joeVote)window.__joeVote(o.key,b);else location.hash='vote'});vo.append(b)});
         $('h-vown').onclick=e=>{if(window.__joeVote)window.__joeVote('',e.currentTarget);else location.hash='vote'};
-        (function hv(){const ms=end2-Date.now();if(ms<=0){$('h-vcd').textContent='Closed · result at 7 PM';return}
-          const m=Math.floor(ms/6e4);$('h-vcd').textContent=`${Math.floor(m/60)}h ${pad(m%60)}m left`;setTimeout(hv,15000)})();
+        const jmp=$('h-jump');jmp.onclick=e=>{e.preventDefault();const tgt=Date.now()<end2?$('h-vote'):$('h-ep2');tgt.scrollIntoView({behavior:'smooth',block:'start'})};
+        (function hv(){const ms=end2-Date.now();if(ms<=0){$('h-vcd').textContent='Closed · result at 7 PM';$('h-jump-t').textContent=`Watch Day ${V2.day} · next episode 7 PM`;return}
+          const m=Math.floor(ms/6e4),left=`${Math.floor(m/60)}h ${pad(m%60)}m left`;$('h-vcd').textContent=left;$('h-jump-t').textContent=`Vote now · ${left}`;setTimeout(hv,15000)})();
         if(!open2)$('h-vdesc').innerHTML='Voting is closed. The result happens in the next episode at <b>7 PM CET</b>.'}
       if(latest){const c2=$('h-cover2');c2.src=cov(latest).replace(/\.jpg$/,'-hd.jpg');c2.onerror=()=>{c2.onerror=()=>c2.remove();c2.src=cov(latest)};
         $('h-ep2-d').textContent=`LATEST · DAY ${latest.day} · ${latest.date||''}`;$('h-ep2-t').textContent=latest.title||'Day '+latest.day;$('h-ep2-p').textContent=latest.text||'';
