@@ -416,6 +416,16 @@ main .hm-crowd b{text-shadow:none}
 .hm-jump .dot{width:9px;height:9px;border-radius:50%;background:#e5484d;box-shadow:0 0 0 0 rgba(229,72,77,.6);animation:jp 1.6s infinite}
 @keyframes jp{70%{box-shadow:0 0 0 8px rgba(229,72,77,0)}100%{box-shadow:0 0 0 0 rgba(229,72,77,0)}}
 .hm-jump b{font-size:18px}
+/* Follower-Zahl: Box unter „Vote now“, beim Scrollen verwandelt sie sich in einen mitlaufenden Kreis oben rechts */
+main .hm-crowd{margin-top:14px;transition:opacity .3s,transform .3s}
+main .hm-crowd.gone{opacity:0;transform:scale(.6) translate(30%,-40%)}
+.crowd-fab{position:fixed;z-index:40;top:calc(14px + env(safe-area-inset-top,0px));right:max(14px,calc(50% - 280px + 14px));width:78px;height:78px;border-radius:50%;display:grid;place-content:center;text-align:center;
+  background:radial-gradient(circle at 35% 30%,#2a3566,#121a38 70%);border:2px solid rgba(255,201,74,.75);box-shadow:0 12px 30px rgba(0,0,0,.55),0 0 18px rgba(255,201,74,.25);
+  opacity:0;transform:scale(.4) translateY(-20px);pointer-events:none;transition:opacity .35s cubic-bezier(.2,.9,.3,1.2),transform .35s cubic-bezier(.2,.9,.3,1.3)}
+.crowd-fab.on{opacity:1;transform:none}
+.crowd-fab b{font:900 24px/1 var(--text);color:var(--gold);letter-spacing:-.02em}
+.crowd-fab small{font:700 9px/1.1 var(--text);color:rgba(255,255,255,.8);text-transform:uppercase;letter-spacing:.05em;margin-top:3px}
+@media (prefers-reduced-motion:reduce){main .hm-crowd,.crowd-fab{transition:none}}
 @media (prefers-reduced-motion:reduce){.hm-jump .dot{animation:none}}
 .hm-desc{margin-top:2px}
 .hm-banner{position:relative;width:100%;margin-bottom:6px}
@@ -473,6 +483,8 @@ main .hm-crowd b{text-shadow:none}
     <h1 class="sr">Joe Has No Dough</h1>
   </header>
   <a class="hm-jump" data-tab="home" href="#h-vote" id="h-jump"><span class="dot" aria-hidden="true"></span><span id="h-jump-t">Vote now</span><b aria-hidden="true">↓</b></a>
+  <div class="hm-crowd" data-tab="home" id="h-crowd-box"><b id="h-crowd">–</b><span>people control<br>Joe right now</span></div>
+  <div class="crowd-fab" id="crowd-fab" aria-hidden="true"><b id="crowd-fab-n">–</b><small>control Joe</small></div>
   <section class="hm-about" data-tab="home" aria-labelledby="ab-h">
     <span class="tag">THE STORY</span>
     <h2 id="ab-h">Joe started with <b>$0</b>.<br>You control his life.</h2>
@@ -485,8 +497,6 @@ main .hm-crowd b{text-shadow:none}
     </ul>
     <small>Joe is a fictional character. Nothing here is financial advice.</small>
   </section>
-
-  <div class="hm-crowd" data-tab="home"><b id="h-crowd">–</b><span>people control<br>Joe right now</span></div>
 
   <a class="hm-money" href="#money" data-tab="home" aria-label="Open Joe's bank">
     <span class="hm-top"><span class="bank-name"><b aria-hidden="true">J</b>JOE'S BANK</span><span class="live"><i aria-hidden="true"></i>Live</span></span>
@@ -930,7 +940,10 @@ main .hm-crowd b{text-shadow:none}
 
     // ---- Startseite v2 ----
     try{
-      let crowd=0;Object.keys(PLAT).forEach(k=>{crowd+=D.followers[k]||0});$('h-crowd').textContent=crowd.toLocaleString('en-US');
+      let crowd=0;Object.keys(PLAT).forEach(k=>{crowd+=D.followers[k]||0});$('h-crowd').textContent=crowd.toLocaleString('en-US');$('crowd-fab-n').textContent=crowd.toLocaleString('en-US');
+      if(!window.__crowdWired){window.__crowdWired=1;const box=$('h-crowd-box'),fab=$('crowd-fab');
+        const upd=()=>{const onHome=!box.hidden&&box.offsetParent!==null,past=onHome&&box.getBoundingClientRect().bottom<40;fab.classList.toggle('on',past);box.classList.toggle('gone',past)};
+        addEventListener('scroll',upd,{passive:true});addEventListener('hashchange',()=>setTimeout(upd,50));upd()}
       $('h-rate2').textContent='$'+curRate;$('h-follow-r').textContent='+$'+curRate+' for him';$('fl-r').textContent='$'+curRate;
       const fl=$('fl-sheet');if(!fl.dataset.wired){fl.dataset.wired=1;document.body.append(fl);
         const closeFl=()=>{fl.classList.remove('open');setTimeout(()=>{fl.hidden=true},220)};
