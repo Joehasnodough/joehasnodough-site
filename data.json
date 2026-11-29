@@ -39,15 +39,15 @@
    },
    "day" : 9,
    "followers" : {
-      "instagram" : 26,
-      "tiktok" : 76,
-      "youtube" : 77
+      "instagram" : 29,
+      "tiktok" : 78,
+      "youtube" : 81
    },
    "interim" : false,
    "likes" : {
-      "instagram" : 91,
-      "tiktok" : 107,
-      "youtube" : 211
+      "instagram" : 102,
+      "tiktok" : 108,
+      "youtube" : 213
    },
    "rent" : {
       "amount" : 900,
@@ -1255,17 +1255,62 @@
          "n" : 1,
          "platform" : "instagram",
          "t" : "2026-11-29T03:07:00+01:00"
+      },
+      {
+         "amt" : 40,
+         "kind" : "follow",
+         "n" : 4,
+         "platform" : "youtube",
+         "rate" : 10,
+         "t" : "2026-11-29T06:50:00+01:00"
+      },
+      {
+         "amt" : 0.5,
+         "kind" : "like",
+         "n" : 2,
+         "platform" : "youtube",
+         "t" : "2026-11-29T06:50:00+01:00"
+      },
+      {
+         "amt" : 20,
+         "kind" : "follow",
+         "n" : 2,
+         "platform" : "tiktok",
+         "rate" : 10,
+         "t" : "2026-11-29T06:50:00+01:00"
+      },
+      {
+         "amt" : 0.25,
+         "kind" : "like",
+         "n" : 1,
+         "platform" : "tiktok",
+         "t" : "2026-11-29T06:50:00+01:00"
+      },
+      {
+         "amt" : 30,
+         "kind" : "follow",
+         "n" : 3,
+         "platform" : "instagram",
+         "rate" : 10,
+         "t" : "2026-11-29T06:50:00+01:00"
+      },
+      {
+         "amt" : 2.75,
+         "kind" : "like",
+         "n" : 11,
+         "platform" : "instagram",
+         "t" : "2026-11-29T06:50:00+01:00"
       }
    ],
-   "updated" : "2026-11-29T03:07:00+01:00",
+   "updated" : "2026-11-29T06:50:00+01:00",
    "vote" : {
       "closes" : "2026-11-29T12:00:00+01:00",
       "day" : 9,
       "leader" : {
-         "at" : "2026-11-29T03:07:00+01:00",
+         "at" : "2026-11-29T06:50:00+01:00",
          "likes" : 1,
          "platform" : "youtube",
-         "text" : "Rent covered ✅ Now pick Joe's dream – comment ONE word: PORSCHE 🏎️ · LANDLORD 🏠 · ROCKSTAR 🎸. Most-liked comment by Sunday 12:00 CET wins. Follow = $10 · like = $0.25. Live bank: joehasnodough.com"
+         "text" : "First viewer!"
       },
       "options" : [
          {
