@@ -39,15 +39,15 @@
    },
    "day" : 9,
    "followers" : {
-      "instagram" : 20,
-      "tiktok" : 70,
-      "youtube" : 75
+      "instagram" : 24,
+      "tiktok" : 75,
+      "youtube" : 74
    },
    "interim" : false,
    "likes" : {
-      "instagram" : 81,
-      "tiktok" : 101,
-      "youtube" : 208
+      "instagram" : 90,
+      "tiktok" : 106,
+      "youtube" : 210
    },
    "rent" : {
       "amount" : 900,
@@ -1166,17 +1166,61 @@
          "n" : 2,
          "platform" : "youtube",
          "t" : "2026-11-28T22:29:00+01:00"
+      },
+      {
+         "amt" : -10,
+         "kind" : "unfollow",
+         "n" : 1,
+         "platform" : "youtube",
+         "t" : "2026-11-29T01:52:00+01:00"
+      },
+      {
+         "amt" : 0.5,
+         "kind" : "like",
+         "n" : 2,
+         "platform" : "youtube",
+         "t" : "2026-11-29T01:52:00+01:00"
+      },
+      {
+         "amt" : 50,
+         "kind" : "follow",
+         "n" : 5,
+         "platform" : "tiktok",
+         "rate" : 10,
+         "t" : "2026-11-29T01:52:00+01:00"
+      },
+      {
+         "amt" : 1.25,
+         "kind" : "like",
+         "n" : 5,
+         "platform" : "tiktok",
+         "t" : "2026-11-29T01:52:00+01:00"
+      },
+      {
+         "amt" : 40,
+         "kind" : "follow",
+         "n" : 4,
+         "platform" : "instagram",
+         "rate" : 10,
+         "t" : "2026-11-29T01:52:00+01:00"
+      },
+      {
+         "amt" : 2.25,
+         "kind" : "like",
+         "n" : 9,
+         "platform" : "instagram",
+         "t" : "2026-11-29T01:52:00+01:00"
       }
    ],
-   "updated" : "2026-11-28T22:29:00+01:00",
+   "updated" : "2026-11-29T01:52:00+01:00",
    "vote" : {
       "closes" : "2026-11-29T12:00:00+01:00",
       "day" : 9,
       "leader" : {
-         "at" : "2026-11-28T22:33:00+01:00",
+         "at" : "2026-11-29T01:52:00+01:00",
          "likes" : 1,
          "platform" : "youtube",
-         "text" : "First viewer!"
+         "text" : "Rent covered ✅ Now pick Joe's dream – comment ONE word: PORSCHE 🏎️ · LANDLORD 🏠 · ROCKSTAR 🎸. Most-liked comment by Sunday 12:00 CET wins. Follow = $10 · like = $0.25. Live bank: joehasnodough.com"
       },
       "options" : [
          {
