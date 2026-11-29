@@ -41,13 +41,13 @@
    "followers" : {
       "instagram" : 35,
       "tiktok" : 80,
-      "youtube" : 112
+      "youtube" : 151
    },
    "interim" : false,
    "likes" : {
       "instagram" : 141,
-      "tiktok" : 110,
-      "youtube" : 254
+      "tiktok" : 111,
+      "youtube" : 304
    },
    "rent" : {
       "amount" : 900,
@@ -1390,9 +1390,31 @@
          "n" : 22,
          "platform" : "instagram",
          "t" : "2026-11-29T12:08:00+01:00"
+      },
+      {
+         "amt" : 390,
+         "kind" : "follow",
+         "n" : 39,
+         "platform" : "youtube",
+         "rate" : 10,
+         "t" : "2026-11-29T18:09:00+01:00"
+      },
+      {
+         "amt" : 12.5,
+         "kind" : "like",
+         "n" : 50,
+         "platform" : "youtube",
+         "t" : "2026-11-29T18:09:00+01:00"
+      },
+      {
+         "amt" : 0.25,
+         "kind" : "like",
+         "n" : 1,
+         "platform" : "tiktok",
+         "t" : "2026-11-29T18:09:00+01:00"
       }
    ],
-   "updated" : "2026-11-29T12:08:00+01:00",
+   "updated" : "2026-11-29T18:09:00+01:00",
    "vote" : {
       "closes" : "2026-11-29T12:00:00+01:00",
       "day" : 9,
