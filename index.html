@@ -379,6 +379,15 @@ body:not(.ready) #h-day,body:not(.ready) #h-bal,body:not(.ready) .hm-rtxt,body:n
 .hm-rules{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:-4px 0 2px}
 .hm-rules span{display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);font:700 13px/1 var(--text);color:var(--ink)}
 .hm-rules b{color:var(--gold)}
+.hm-about{background:var(--app-bg);color:var(--app-ink);border-radius:30px;padding:22px 20px;box-shadow:0 24px 60px rgba(0,0,0,.45);display:grid;gap:12px}
+.hm-about .tag{justify-self:start;font:800 12px/1 var(--text);letter-spacing:2px;color:#fff;background:#1F9D5C;padding:7px 12px;border-radius:999px}
+.hm-about h2{font:900 28px/1.08 var(--text);letter-spacing:-.02em;margin:0}.hm-about h2 b{color:var(--gold-ink)}
+.hm-about p{margin:0;font:500 15px/1.5 var(--text);color:var(--app-muted)}
+.hm-about ul{list-style:none;margin:2px 0 0;padding:0;display:grid;gap:10px}
+.hm-about li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:10px;align-items:start;background:var(--app-tile);border-radius:16px;padding:12px}
+.hm-about li i{font-style:normal;font-size:20px;width:36px;height:36px;border-radius:12px;display:grid;place-items:center;background:rgba(255,201,74,.18)}
+.hm-about li span{font:500 14px/1.45 var(--text);color:var(--app-muted)}.hm-about li span b{color:var(--app-ink);font-weight:800}
+.hm-about small{font:500 12px/1.4 var(--text);color:var(--app-muted);text-align:center}
 .hm-banner{position:relative;width:100%;margin-bottom:6px}
 .hm-banner img{display:block;width:100%;height:auto;border-radius:24px;box-shadow:0 18px 50px rgba(0,0,0,.5),0 0 0 1px rgba(255,201,74,.25)}
 .hm-banner .hm-day{bottom:-12px}
@@ -435,7 +444,18 @@ body:not(.ready) #h-day,body:not(.ready) #h-bal,body:not(.ready) .hm-rtxt,body:n
   </header>
 
   <div class="hm-crowd" data-tab="home"><b id="h-crowd">–</b><span>people control<br>Joe right now</span></div>
-  <div class="hm-rules" data-tab="home"><span>👤 Follow = <b id="h-rate2">$10</b></span><span>❤️ Like = <b>$0.25</b></span><span>💬 Top comment <b>decides</b></span></div>
+  <section class="hm-about" data-tab="home" aria-labelledby="ab-h">
+    <span class="tag">THE STORY</span>
+    <h2 id="ab-h">Joe started with <b>$0</b>.<br>You control his life.</h2>
+    <p>Joe is a normal guy in a normal city. No job, an empty fridge – and rent due in 30 days. So he handed the controls to you.</p>
+    <ul>
+      <li><i>💰</i><span><b>You are his income.</b> Every new follower pays Joe <b id="h-rate2">$10</b>, every like <b>$0.25</b> – more at 1K and 10K followers.</span></li>
+      <li><i>💬</i><span><b>You are his brain.</b> Comment ONE word under the newest episode. The most-liked comment on YouTube, TikTok or Instagram by <b>12:00 CET</b> decides what Joe does next – his job, his money, his dreams.</span></li>
+      <li><i>📊</i><span><b>Every number is real.</b> Counted from your follows and likes. Joe's investments run in his own fictional market, moved by your activity.</span></li>
+      <li><i>🕖</i><span><b>New episode every day at 7 PM CET.</b> Every Sunday at 8 PM: the full week recap on YouTube.</span></li>
+    </ul>
+    <small>Joe is a fictional character. Nothing here is financial advice.</small>
+  </section>
 
   <a class="hm-money" href="#money" data-tab="home" aria-label="Open Joe's bank">
     <span class="hm-top"><span class="bank-name"><b aria-hidden="true">J</b>JOE'S BANK</span><span class="live"><i aria-hidden="true"></i>Live</span></span>
