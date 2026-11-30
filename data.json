@@ -39,14 +39,14 @@
    },
    "day" : 10,
    "followers" : {
-      "instagram" : 38,
-      "tiktok" : 80,
+      "instagram" : 43,
+      "tiktok" : 82,
       "youtube" : 144
    },
    "interim" : false,
    "likes" : {
-      "instagram" : 148,
-      "tiktok" : 113,
+      "instagram" : 150,
+      "tiktok" : 121,
       "youtube" : 302
    },
    "rent" : {
@@ -1502,14 +1502,44 @@
          "n" : 4,
          "platform" : "instagram",
          "t" : "2026-11-29T21:11:00+01:00"
+      },
+      {
+         "amt" : 20,
+         "kind" : "follow",
+         "n" : 2,
+         "platform" : "tiktok",
+         "rate" : 10,
+         "t" : "2026-11-30T05:37:00+01:00"
+      },
+      {
+         "amt" : 2,
+         "kind" : "like",
+         "n" : 8,
+         "platform" : "tiktok",
+         "t" : "2026-11-30T05:37:00+01:00"
+      },
+      {
+         "amt" : 50,
+         "kind" : "follow",
+         "n" : 5,
+         "platform" : "instagram",
+         "rate" : 10,
+         "t" : "2026-11-30T05:37:00+01:00"
+      },
+      {
+         "amt" : 0.5,
+         "kind" : "like",
+         "n" : 2,
+         "platform" : "instagram",
+         "t" : "2026-11-30T05:37:00+01:00"
       }
    ],
-   "updated" : "2026-11-29T21:11:00+01:00",
+   "updated" : "2026-11-30T05:37:00+01:00",
    "vote" : {
       "closes" : "2026-11-30T12:00:00+01:00",
       "day" : 10,
       "leader" : {
-         "at" : "2026-11-29T21:11:00+01:00",
+         "at" : "2026-11-30T05:37:00+01:00",
          "likes" : 0,
          "platform" : "youtube",
          "text" : "First gig 🎸 Comment ONE word: PARK (tips, free but risky) or OPEN MIC ($50, bigger crowd). Most-liked comment by Monday 12:00 CET wins. Follow = $10 · like = $0.25. Live bank: joehasnodough.com"
