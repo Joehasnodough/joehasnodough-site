@@ -39,15 +39,15 @@
    },
    "day" : 10,
    "followers" : {
-      "instagram" : 43,
-      "tiktok" : 82,
-      "youtube" : 144
+      "instagram" : 46,
+      "tiktok" : 86,
+      "youtube" : 234
    },
    "interim" : false,
    "likes" : {
-      "instagram" : 150,
-      "tiktok" : 121,
-      "youtube" : 302
+      "instagram" : 159,
+      "tiktok" : 125,
+      "youtube" : 471
    },
    "rent" : {
       "amount" : 900,
@@ -1532,9 +1532,54 @@
          "n" : 2,
          "platform" : "instagram",
          "t" : "2026-11-30T05:37:00+01:00"
+      },
+      {
+         "amt" : 900,
+         "kind" : "follow",
+         "n" : 90,
+         "platform" : "youtube",
+         "rate" : 10,
+         "t" : "2026-11-30T17:13:00+01:00"
+      },
+      {
+         "amt" : 42.25,
+         "kind" : "like",
+         "n" : 169,
+         "platform" : "youtube",
+         "t" : "2026-11-30T17:13:00+01:00"
+      },
+      {
+         "amt" : 40,
+         "kind" : "follow",
+         "n" : 4,
+         "platform" : "tiktok",
+         "rate" : 10,
+         "t" : "2026-11-30T17:13:00+01:00"
+      },
+      {
+         "amt" : 1,
+         "kind" : "like",
+         "n" : 4,
+         "platform" : "tiktok",
+         "t" : "2026-11-30T17:13:00+01:00"
+      },
+      {
+         "amt" : 30,
+         "kind" : "follow",
+         "n" : 3,
+         "platform" : "instagram",
+         "rate" : 10,
+         "t" : "2026-11-30T17:13:00+01:00"
+      },
+      {
+         "amt" : 2.25,
+         "kind" : "like",
+         "n" : 9,
+         "platform" : "instagram",
+         "t" : "2026-11-30T17:13:00+01:00"
       }
    ],
-   "updated" : "2026-11-30T05:37:00+01:00",
+   "updated" : "2026-11-30T17:13:00+01:00",
    "vote" : {
       "closes" : "2026-11-30T12:00:00+01:00",
       "day" : 10,
