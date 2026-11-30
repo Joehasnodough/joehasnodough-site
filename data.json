@@ -37,7 +37,7 @@
       "text" : "New faces soon – you decide who.",
       "title" : "Who's next?"
    },
-   "day" : 10,
+   "day" : 11,
    "followers" : {
       "instagram" : 46,
       "tiktok" : 86,
@@ -46,8 +46,8 @@
    "interim" : false,
    "likes" : {
       "instagram" : 159,
-      "tiktok" : 125,
-      "youtube" : 471
+      "tiktok" : 126,
+      "youtube" : 480
    },
    "rent" : {
       "amount" : 900,
@@ -147,6 +147,16 @@
       {
          "date" : "30 Nov",
          "day" : 11,
+         "event" : {
+            "label" : "RENT-TO-OWN",
+            "type" : "twist"
+         },
+         "text" : "The landlord's message: he's selling – and offers Joe his own flat as rent-to-own. $4,500 now, the flat is Joe's to buy later; back out and the money is gone. 7 days to decide. Your vote (Instagram): \"Open mic\" – $50, Joe on guitar, Leo on buckets, one song from grandpa's songbook. 12 people, nobody left. The owner answers tomorrow. In the last row sat Mr. Novak… crying.",
+         "title" : "$4,500 to own it?"
+      },
+      {
+         "date" : "1 Dec",
+         "day" : 12,
          "text" : "Drops at 7 PM CET with the result of your vote.",
          "upcoming" : true
       }
@@ -1577,30 +1587,52 @@
          "n" : 9,
          "platform" : "instagram",
          "t" : "2026-11-30T17:13:00+01:00"
+      },
+      {
+         "amt" : 2.25,
+         "kind" : "like",
+         "n" : 9,
+         "platform" : "youtube",
+         "t" : "2026-11-30T19:30:00+01:00"
+      },
+      {
+         "amt" : 0.25,
+         "kind" : "like",
+         "n" : 1,
+         "platform" : "tiktok",
+         "t" : "2026-11-30T19:30:00+01:00"
+      },
+      {
+         "amt" : -50,
+         "kind" : "cost",
+         "sub" : "Day 11 · your vote: open mic",
+         "t" : "2026-11-30T19:00:00+01:00",
+         "title" : "Open mic fee"
+      },
+      {
+         "amt" : -12,
+         "kind" : "cost",
+         "sub" : "Day 11 · living costs",
+         "t" : "2026-11-30T19:00:00+01:00",
+         "title" : "Food"
       }
    ],
-   "updated" : "2026-11-30T17:13:00+01:00",
+   "updated" : "2026-11-30T19:30:00+01:00",
    "vote" : {
-      "closes" : "2026-11-30T12:00:00+01:00",
-      "day" : 10,
-      "leader" : {
-         "at" : "2026-11-30T05:37:00+01:00",
-         "likes" : 0,
-         "platform" : "youtube",
-         "text" : "First gig 🎸 Comment ONE word: PARK (tips, free but risky) or OPEN MIC ($50, bigger crowd). Most-liked comment by Monday 12:00 CET wins. Follow = $10 · like = $0.25. Live bank: joehasnodough.com"
-      },
+      "closes" : "2026-12-01T12:00:00+01:00",
+      "day" : 11,
       "options" : [
          {
-            "key" : "PARK",
-            "note" : "Free · but risky",
-            "title" : "Play for tips in the park"
+            "key" : "DEAL",
+            "note" : "Find ≈ $2,000 in 7 days",
+            "title" : "Sign now and hustle"
          },
          {
-            "key" : "OPEN MIC",
-            "note" : "$50 to play · bigger crowd",
-            "title" : "Open mic night at a bar"
+            "key" : "NOVAK",
+            "note" : "He always wants something back",
+            "title" : "Go halves with old Mr. Novak"
          }
       ],
-      "question" : "Joe's first gig. Where does the band play?"
+      "question" : "The landlord's deal: $4,500 in 7 days. What does Joe do?"
    }
 }
