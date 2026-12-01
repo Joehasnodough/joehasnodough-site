@@ -37,7 +37,7 @@
       "text" : "New faces soon – you decide who.",
       "title" : "Who's next?"
    },
-   "day" : 11,
+   "day" : 12,
    "followers" : {
       "instagram" : 48,
       "tiktok" : 86,
@@ -157,6 +157,16 @@
       {
          "date" : "1 Dec",
          "day" : 12,
+         "event" : {
+            "label" : "SIGNED",
+            "type" : "twist"
+         },
+         "text" : "Nobody voted – so the rule kicked in: DEAL. Joe signed the rent-to-own. By Monday 12:00 he needs $5,400 (deal + rent), or the offer is gone. Why Mr. Novak cried: Leo's grandpa wrote that song – they played it together fifty years ago. No paid gig yet: \"Bring a bigger crowd.\" Then Novak whispered: \"That apartment? It was his.\"",
+         "title" : "$1,600 overnight"
+      },
+      {
+         "date" : "2 Dec",
+         "day" : 13,
          "text" : "Drops at 7 PM CET with the result of your vote.",
          "upcoming" : true
       }
@@ -1666,24 +1676,31 @@
          "n" : 4,
          "platform" : "instagram",
          "t" : "2026-12-01T18:51:00+01:00"
+      },
+      {
+         "amt" : -12,
+         "kind" : "cost",
+         "sub" : "Day 12 · living costs",
+         "t" : "2026-12-01T19:19:00+01:00",
+         "title" : "Food"
       }
    ],
    "updated" : "2026-12-01T18:51:00+01:00",
    "vote" : {
-      "closes" : "2026-12-01T12:00:00+01:00",
-      "day" : 11,
+      "closes" : "2026-12-02T12:00:00+01:00",
+      "day" : 12,
       "options" : [
          {
-            "key" : "DEAL",
-            "note" : "Find ≈ $2,000 in 7 days",
-            "title" : "Sign now and hustle"
+            "key" : "DRUMS",
+            "note" : "−$300 · the deal gets tight",
+            "title" : "Buy him a used drum kit"
          },
          {
-            "key" : "NOVAK",
-            "note" : "He always wants something back",
-            "title" : "Go halves with old Mr. Novak"
+            "key" : "SAVE",
+            "note" : "Leo keeps his buckets",
+            "title" : "Keep every dollar"
          }
       ],
-      "question" : "The landlord's deal: $4,500 in 7 days. What does Joe do?"
+      "question" : "Leo turns 10 on Thursday. What does Joe do?"
    }
 }
