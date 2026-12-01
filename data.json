@@ -41,13 +41,13 @@
    "followers" : {
       "instagram" : 48,
       "tiktok" : 86,
-      "youtube" : 390
+      "youtube" : 410
    },
    "interim" : false,
    "likes" : {
       "instagram" : 163,
       "tiktok" : 127,
-      "youtube" : 723
+      "youtube" : 743
    },
    "rent" : {
       "amount" : 900,
@@ -1683,12 +1683,33 @@
          "sub" : "Day 12 · living costs",
          "t" : "2026-12-01T19:19:00+01:00",
          "title" : "Food"
+      },
+      {
+         "amt" : 200,
+         "kind" : "follow",
+         "n" : 20,
+         "platform" : "youtube",
+         "rate" : 10,
+         "t" : "2026-12-01T19:27:00+01:00"
+      },
+      {
+         "amt" : 5,
+         "kind" : "like",
+         "n" : 20,
+         "platform" : "youtube",
+         "t" : "2026-12-01T19:27:00+01:00"
       }
    ],
-   "updated" : "2026-12-01T18:51:00+01:00",
+   "updated" : "2026-12-01T19:27:00+01:00",
    "vote" : {
       "closes" : "2026-12-02T12:00:00+01:00",
       "day" : 12,
+      "leader" : {
+         "at" : "2026-12-01T19:27:00+01:00",
+         "likes" : 0,
+         "platform" : "youtube",
+         "text" : "DRUMS or SAVE? 🥁 Leo turns 10 on Thursday. DRUMS = $300 drum kit (Joe's apartment deal gets tight) · SAVE = keep the money. Comment ONE word – most-liked by Wednesday 12:00 CET wins. Live bank: joehasnodough.com"
+      },
       "options" : [
          {
             "key" : "DRUMS",
