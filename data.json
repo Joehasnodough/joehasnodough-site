@@ -41,13 +41,13 @@
    "followers" : {
       "instagram" : 48,
       "tiktok" : 86,
-      "youtube" : 410
+      "youtube" : 450
    },
    "interim" : false,
    "likes" : {
       "instagram" : 163,
-      "tiktok" : 127,
-      "youtube" : 743
+      "tiktok" : 130,
+      "youtube" : 812
    },
    "rent" : {
       "amount" : 900,
@@ -1698,14 +1698,36 @@
          "n" : 20,
          "platform" : "youtube",
          "t" : "2026-12-01T19:27:00+01:00"
+      },
+      {
+         "amt" : 400,
+         "kind" : "follow",
+         "n" : 40,
+         "platform" : "youtube",
+         "rate" : 10,
+         "t" : "2026-12-02T02:32:00+01:00"
+      },
+      {
+         "amt" : 17.25,
+         "kind" : "like",
+         "n" : 69,
+         "platform" : "youtube",
+         "t" : "2026-12-02T02:32:00+01:00"
+      },
+      {
+         "amt" : 0.75,
+         "kind" : "like",
+         "n" : 3,
+         "platform" : "tiktok",
+         "t" : "2026-12-02T02:32:00+01:00"
       }
    ],
-   "updated" : "2026-12-01T19:27:00+01:00",
+   "updated" : "2026-12-02T02:32:00+01:00",
    "vote" : {
       "closes" : "2026-12-02T12:00:00+01:00",
       "day" : 12,
       "leader" : {
-         "at" : "2026-12-01T19:27:00+01:00",
+         "at" : "2026-12-02T02:32:00+01:00",
          "likes" : 0,
          "platform" : "youtube",
          "text" : "DRUMS or SAVE? 🥁 Leo turns 10 on Thursday. DRUMS = $300 drum kit (Joe's apartment deal gets tight) · SAVE = keep the money. Comment ONE word – most-liked by Wednesday 12:00 CET wins. Live bank: joehasnodough.com"
