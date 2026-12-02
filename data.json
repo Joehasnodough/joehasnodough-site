@@ -41,13 +41,13 @@
    "followers" : {
       "instagram" : 50,
       "tiktok" : 86,
-      "youtube" : 479
+      "youtube" : 486
    },
    "interim" : false,
    "likes" : {
       "instagram" : 171,
       "tiktok" : 130,
-      "youtube" : 895
+      "youtube" : 904
    },
    "rent" : {
       "amount" : 900,
@@ -1803,12 +1803,33 @@
          "sub" : "Day 13 · living costs",
          "t" : "2026-12-02T18:34:00+01:00",
          "title" : "Food"
+      },
+      {
+         "amt" : 70,
+         "kind" : "follow",
+         "n" : 7,
+         "platform" : "youtube",
+         "rate" : 10,
+         "t" : "2026-12-02T23:42:00+01:00"
+      },
+      {
+         "amt" : 2.25,
+         "kind" : "like",
+         "n" : 9,
+         "platform" : "youtube",
+         "t" : "2026-12-02T23:42:00+01:00"
       }
    ],
-   "updated" : "2026-12-02T18:08:00+01:00",
+   "updated" : "2026-12-02T23:42:00+01:00",
    "vote" : {
       "closes" : "2026-12-03T12:00:00+01:00",
       "day" : 13,
+      "leader" : {
+         "at" : "2026-12-02T23:42:00+01:00",
+         "likes" : 0,
+         "platform" : "youtube",
+         "text" : "BANK or PARTY? 🥶 Joe's account is frozen. The only slot to unlock it is tomorrow 3 PM – exactly when Leo's party starts. Comment ONE word – most-liked by Thursday 12:00 CET wins. Live bank: joehasnodough.com"
+      },
       "options" : [
          {
             "key" : "BANK",
