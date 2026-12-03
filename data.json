@@ -41,13 +41,13 @@
    "followers" : {
       "instagram" : 50,
       "tiktok" : 86,
-      "youtube" : 486
+      "youtube" : 525
    },
    "interim" : false,
    "likes" : {
       "instagram" : 171,
       "tiktok" : 130,
-      "youtube" : 904
+      "youtube" : 958
    },
    "rent" : {
       "amount" : 900,
@@ -1818,14 +1818,29 @@
          "n" : 9,
          "platform" : "youtube",
          "t" : "2026-12-02T23:42:00+01:00"
+      },
+      {
+         "amt" : 390,
+         "kind" : "follow",
+         "n" : 39,
+         "platform" : "youtube",
+         "rate" : 10,
+         "t" : "2026-12-03T02:47:00+01:00"
+      },
+      {
+         "amt" : 13.5,
+         "kind" : "like",
+         "n" : 54,
+         "platform" : "youtube",
+         "t" : "2026-12-03T02:47:00+01:00"
       }
    ],
-   "updated" : "2026-12-02T23:42:00+01:00",
+   "updated" : "2026-12-03T02:47:00+01:00",
    "vote" : {
       "closes" : "2026-12-03T12:00:00+01:00",
       "day" : 13,
       "leader" : {
-         "at" : "2026-12-02T23:42:00+01:00",
+         "at" : "2026-12-03T02:47:00+01:00",
          "likes" : 0,
          "platform" : "youtube",
          "text" : "BANK or PARTY? 🥶 Joe's account is frozen. The only slot to unlock it is tomorrow 3 PM – exactly when Leo's party starts. Comment ONE word – most-liked by Thursday 12:00 CET wins. Live bank: joehasnodough.com"
