@@ -41,13 +41,13 @@
    "followers" : {
       "instagram" : 50,
       "tiktok" : 86,
-      "youtube" : 525
+      "youtube" : 533
    },
    "interim" : false,
    "likes" : {
       "instagram" : 171,
-      "tiktok" : 130,
-      "youtube" : 967
+      "tiktok" : 132,
+      "youtube" : 981
    },
    "rent" : {
       "amount" : 900,
@@ -1858,9 +1858,31 @@
          "sub" : "Day 14 · living costs",
          "t" : "2026-12-04T19:54:39+01:00",
          "title" : "Food"
+      },
+      {
+         "amt" : 80,
+         "kind" : "follow",
+         "n" : 8,
+         "platform" : "youtube",
+         "rate" : 10,
+         "t" : "2026-12-05T06:09:00+01:00"
+      },
+      {
+         "amt" : 3.5,
+         "kind" : "like",
+         "n" : 14,
+         "platform" : "youtube",
+         "t" : "2026-12-05T06:09:00+01:00"
+      },
+      {
+         "amt" : 0.5,
+         "kind" : "like",
+         "n" : 2,
+         "platform" : "tiktok",
+         "t" : "2026-12-05T06:09:00+01:00"
       }
    ],
-   "updated" : "2026-12-04T19:20:00+01:00",
+   "updated" : "2026-12-05T06:09:00+01:00",
    "vote" : {
       "closes" : "2026-12-05T12:00:00+01:00",
       "day" : 14,
