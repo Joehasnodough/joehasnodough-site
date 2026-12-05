@@ -28,7 +28,7 @@
 <body>
 <title>Joe Has No Dough Live</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap">
 <style>
 /* Layout: one narrow column like a banking app on a night-city ground; gold only where money moves. Single dark look on purpose (matches the videos). */
 :root{
@@ -474,6 +474,94 @@ main .hm-crowd.gone{opacity:0;transform:scale(.6) translate(30%,-40%)}
 
 .hm-abc.words{flex-direction:column;gap:5px;bottom:14px}.hm-abc i.w{flex:none;height:26px;font-size:12px;letter-spacing:1px;border-radius:9px}
 .vt-q-likes.votes svg{display:none}
+/* ---- Stats v2 (05.12.2026): Look der Video-Einblendungen (werkzeug/remotion/src/joe/design.tsx) ----
+   dunkle Glas-Karten, Gold-Label, weiße schwere Titel; Rot/Grün/Violett nur als Fläche mit heller Schrift. */
+.s2{--s2-panel:rgba(14,23,48,.92);--s2-line:rgba(255,255,255,.14);--s2-mut:rgba(255,255,255,.72);--s2-cream:#FFF6E0;--s2-red:#E5484D;--s2-green:#1F9D5C;--s2-violet:#7C5CFF;
+  background:var(--s2-panel);border:1px solid var(--s2-line);border-radius:28px;padding:20px;color:#fff;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.s2 h2{font:900 22px/1.12 var(--text);color:#fff;letter-spacing:-.01em;margin-top:4px}
+.s2-lab{display:block;font:800 11.5px/1.2 var(--text);letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.s2-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:16px}
+.s2-note{margin:10px 0 0;font:600 13.5px/1.45 var(--text);color:var(--s2-mut)}
+.s2-pill{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:999px;font:800 13px/1 var(--text);letter-spacing:.04em;white-space:nowrap;background:rgba(255,201,74,.92);color:#1A1408}
+.s2-pill.green{background:rgba(31,157,92,.85);color:var(--s2-cream)}.s2-pill.red{background:rgba(229,72,77,.85);color:var(--s2-cream)}
+.s2-pill.dark{background:rgba(255,255,255,.08);border:1px solid var(--s2-line);color:#fff}
+.s2-chip{flex:none;padding:8px 14px;border-radius:999px;background:var(--gold);color:#1A1408;font:900 14px/1 var(--text);letter-spacing:.04em;white-space:nowrap}
+.s2-chip.dark{background:rgba(255,255,255,.08);border:1px solid var(--s2-line);color:#fff;font-weight:800}
+.s2-chip.won{background:rgba(31,157,92,.85);color:var(--s2-cream)}.s2-chip.lost{background:rgba(229,72,77,.85);color:var(--s2-cream)}
+/* Geld wie im Video: kleines hochgestelltes $ und Cents */
+.m{display:inline-flex;align-items:flex-start;line-height:1;font-variant-numeric:tabular-nums;white-space:nowrap}
+.m sup{font-size:.42em;font-weight:800;margin-top:.12em;vertical-align:baseline}.m sup:first-child{margin-right:.04em}.m sup.c{margin-left:.03em}
+.m .sg{margin-right:.12em}
+/* Kopf: „You paid Joe“ */
+.s2-hero{border:2px solid var(--gold);text-align:center;display:grid;justify-items:center;gap:6px;padding:22px 18px 18px;
+  background:radial-gradient(120% 90% at 50% 0%,rgba(255,201,74,.16),transparent 60%),var(--s2-panel)}
+.s2-big{font:900 clamp(54px,16vw,72px)/1 var(--text);letter-spacing:-.02em;color:#fff;margin-top:4px}
+.s2-hero .s2-note{margin:2px 0 6px}
+.s2-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;width:100%;margin-top:4px}
+.s2-kpis div{background:rgba(255,255,255,.06);border:1px solid var(--s2-line);border-radius:18px;padding:12px 6px;display:grid;gap:4px}
+.s2-kpis b{font:900 22px/1 var(--text);color:#fff;letter-spacing:-.01em}.s2-kpis div>span{font:700 11px/1 var(--text);letter-spacing:.12em;text-transform:uppercase;color:var(--s2-mut)}
+/* Challenge-Leiste */
+.s2-off{display:none!important}
+.s2-ch-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.s2-ch-t{min-width:0}.s2-ch h2{font-size:26px;text-transform:uppercase;letter-spacing:.01em}
+.s2-seg{display:grid;grid-template-columns:repeat(var(--n,3),minmax(0,1fr));gap:8px;margin-top:14px}
+.s2-seg i{height:14px;border-radius:7px;background:rgba(255,255,255,.15);overflow:hidden;position:relative}
+.s2-seg i::after{content:"";position:absolute;inset:0;width:0;border-radius:7px;background:linear-gradient(90deg,var(--gold-deep),var(--gold));transition:width 1s cubic-bezier(.2,.8,.2,1)}
+.s2-seg i.on::after{width:100%}.s2-seg.won i::after{background:var(--s2-green)}.s2-seg.lost i::after{background:var(--s2-red)}
+.s2-seg small{display:block}
+.s2-days{display:grid;grid-template-columns:repeat(var(--n,3),minmax(0,1fr));gap:8px;margin-top:6px;font:700 11px/1 var(--text);letter-spacing:.1em;color:var(--s2-mut);text-align:center}
+.s2-days .now{color:var(--gold)}
+.s2-ch-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:14px}
+.s2-ch-foot>span:first-child{font:600 13.5px/1.4 var(--text);color:var(--s2-mut);flex:1 1 180px}
+/* Plattform-Rennen */
+.s2-race{display:grid;gap:8px}
+.s2-lane{display:grid;grid-template-columns:42px minmax(0,1fr) auto;gap:12px;align-items:center;background:rgba(255,255,255,.05);border:1px solid var(--s2-line);border-radius:18px;padding:11px 14px 11px 11px}
+.s2-lane .ic{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;color:#fff;font:800 13px/1 var(--text);position:relative}
+.s2-lane .rk{position:absolute;left:-6px;top:-6px;width:19px;height:19px;border-radius:50%;background:#2a3358;color:#fff;font:900 10px/19px var(--text);text-align:center;box-shadow:0 0 0 2px #0e1730}
+.s2-lane .rk.first{background:var(--gold);color:#1A1408}
+.s2-trk{height:10px;border-radius:5px;background:rgba(255,255,255,.12);overflow:hidden}.s2-trk i{display:block;height:100%;width:0;border-radius:5px;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.s2-meta{display:flex;gap:12px;margin-top:7px;font:700 12px/1 var(--text);color:var(--s2-mut)}.s2-meta span{display:inline-flex;align-items:center;gap:4px}
+.s2-meta svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.s2-lane .amt{font:900 20px/1 var(--text);color:#fff}
+/* Kurve */
+.s2-chart text{font-family:var(--text);font-size:11px;fill:rgba(255,255,255,.6);font-weight:600}
+.s2-chart .v{fill:#fff;font-weight:800;font-size:12px}.s2-chart .v.last{fill:#1A1408}
+.s2-evkey{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.s2-evkey:empty{display:none}
+.s2-ev{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:999px;background:color-mix(in srgb,var(--ev) 85%,transparent);color:#FFF6E0;font:800 11px/1 var(--text);letter-spacing:.06em}
+.s2-ev b{opacity:.8;font-weight:700}
+/* Stufen */
+.s2-road .st-road-trk{background:rgba(255,255,255,.12)}
+.s2-road .st-node .dot{background:#141d3c;border:2px solid var(--s2-line);color:var(--s2-mut)}
+.s2-road .st-node small{color:var(--s2-mut)}
+.s2-road .st-node.done .dot{background:linear-gradient(rgba(255,201,74,.14),rgba(255,201,74,.14)),#141d3c;border-color:var(--gold);color:var(--gold)}
+.s2-road .st-node.on .dot{background:var(--gold);border-color:var(--gold);color:#1A1408;box-shadow:0 0 0 5px rgba(255,201,74,.25)}
+.s2-road .st-node.on small{color:#fff}
+/* Miete (läuft nur im Hintergrund) */
+.s2-rent .s2-head{margin-bottom:12px}.s2-rent h2{font-size:19px}
+.s2-bar{height:12px;border-radius:6px;background:rgba(255,255,255,.12);overflow:hidden}
+.s2-bar i{display:block;height:100%;width:0;border-radius:6px;background:linear-gradient(90deg,var(--gold-deep),var(--gold));transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+.s2-bar i.ok{background:var(--s2-green)}
+@media (max-width:380px){.s2{padding:16px}.s2-kpis b{font-size:19px}.s2-ch h2{font-size:22px}.s2-lane .amt{font-size:17px}}
+@media (prefers-reduced-motion:reduce){.s2-seg i::after,.s2-trk i,.s2-bar i{transition:none}}
+/* Typo-Feinschliff 05.12. (Nutzer: Schriften einheitlich, alles auf einer Linie): Video-Schrift, eine Skala, alles linksbündig */
+.s2{font-family:"SF Pro Display",-apple-system,BlinkMacSystemFont,"Inter","Helvetica Neue",Arial,sans-serif;text-align:left}
+.s2 *{font-family:inherit!important}
+.s2 h2,.s2-ch h2,.s2-rent h2{font-size:22px;font-weight:800;line-height:1.15;letter-spacing:-.01em;text-transform:none;margin-top:6px}
+.s2-ch h2{text-transform:uppercase;letter-spacing:.01em}
+.s2-lab{font-size:11px;font-weight:800;letter-spacing:.18em;line-height:1}
+.s2-note,.s2-ch-foot>span:first-child{font-size:14px;font-weight:500;line-height:1.45}
+.s2-hero{text-align:left;justify-items:start;gap:0;padding:20px}
+.s2-big{margin-top:12px;font-size:clamp(52px,15vw,68px)}
+.s2-hero .s2-pill{margin-top:14px}
+.s2-hero .s2-note{margin:12px 0 0}
+.s2-kpis{margin-top:16px}
+.s2-kpis div{padding:12px;justify-items:start}
+.s2-kpis b{font-size:20px;font-weight:800}
+.s2-kpis div>span{font-size:10.5px;font-weight:700;letter-spacing:.14em}
+.s2-days{text-align:left}
+.s2-lane .amt{font-size:19px;font-weight:800}
+.s2-pill,.s2-chip{font-weight:800;font-size:13px;letter-spacing:.04em}
+.s2-ev{font-size:11px;font-weight:800}
 </style>
 
 <main class="wrap">
@@ -590,37 +678,48 @@ main .hm-crowd.gone{opacity:0;transform:scale(.6) translate(30%,-40%)}
     <div class="bank-foot"><span id="updated">Updating…</span><span id="next"></span></div>
   </section>
 
-  <section class="panel" data-tab="stats" aria-labelledby="rent-h">
-    <div class="panel-head"><h2 id="rent-h">Rent</h2><span class="eyebrow" id="rent-day">Day 1 of 30</span></div>
-    <div class="st-rent">
-      <svg class="st-ring" viewBox="0 0 120 120" role="img" aria-labelledby="ring-t"><title id="ring-t">Rent saved</title>
-        <defs><linearGradient id="gold-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd76e"/><stop offset="1" stop-color="#e0a21a"/></linearGradient></defs>
-        <circle cx="60" cy="60" r="50" class="trk"/><circle cx="60" cy="60" r="50" class="val" id="ring-val" transform="rotate(-90 60 60)"/>
-        <text x="60" y="60" class="big num" id="ring-saved">$0</text><text x="60" y="78" class="sm" id="ring-of">of $900</text></svg>
-      <div class="st-side">
-        <div><b class="num" id="rent-left">–</b><span>to go</span></div>
-        <div><b class="num" id="rent-days">–</b><span>days left</span></div>
-      </div>
-    </div>
-    <div class="st-cal" id="rent-cal" aria-hidden="true"></div>
-    <div class="st-evkey" id="cal-key"></div>
-    <div class="st-need">
-      <div class="st-need-l"><span>Joe needs per day</span><b class="num" id="need-day">–</b></div>
-      <div class="st-pills"><span class="st-pill"><svg viewBox="0 0 24 24"><circle cx="10" cy="8" r="3.5"/><path d="M3.5 20a6.5 6.5 0 0 1 13 0M19 8v6M16 11h6"/></svg><b class="num" id="need-f">–</b></span><i>or</i><span class="st-pill"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z"/></svg><b class="num" id="need-l">–</b></span></div>
+  <!-- Stats v2 (05.12.2026): dunkler Video-Stil wie die Einblendungen (joe/design.tsx) -->
+  <section class="s2 s2-hero" data-tab="stats" aria-labelledby="s2-h">
+    <div class="s2-lab" id="s2-h">You paid Joe · <span id="s2-day">Day 1</span></div>
+    <div class="s2-big" id="s2-fan">$0</div>
+    <span class="s2-pill green" id="s2-today" hidden></span>
+    <p class="s2-note">Every follow and like turns into real money for Joe.</p>
+    <div class="s2-kpis">
+      <div><b class="num" id="s2-f">–</b><span>followers</span></div>
+      <div><b class="num" id="s2-l">–</b><span>likes</span></div>
+      <div><b class="num" id="s2-bal">–</b><span>balance</span></div>
     </div>
   </section>
 
-  <section class="panel" data-tab="stats" aria-labelledby="race-h">
-    <div class="panel-head"><h2 id="race-h">Who pays Joe</h2><span class="eyebrow">Platform race</span></div>
-    <div class="st-race" id="race"></div>
+  <section class="s2 s2-ch s2-off" data-tab="stats" id="s2-ch" aria-labelledby="ch-h">
+    <div class="s2-ch-top">
+      <div class="s2-ch-t"><span class="s2-lab">Challenge</span><h2 id="ch-h">–</h2></div>
+      <span class="s2-chip" id="ch-chip">DAY 1/3</span>
+    </div>
+    <div class="s2-seg" id="ch-seg" aria-hidden="true"></div>
+    <div class="s2-ch-foot"><span id="ch-note"></span><span class="s2-pill green" id="ch-reward" hidden></span></div>
   </section>
 
-  <section class="panel" data-tab="stats" aria-labelledby="curve-h">
-    <div class="panel-head"><h2 id="curve-h">Balance</h2><span class="eyebrow">End of each day</span></div>
-    <svg class="st-chart" id="curve" viewBox="0 0 320 150" role="img" aria-label="Balance at the end of each day"></svg>
-    <div class="st-evkey" id="curve-key"></div>
-    <div class="panel-head" style="margin:18px 0 10px"><h2 style="font-size:16px">Pay per follower</h2><span class="eyebrow num" id="tier-prog">–</span></div>
-    <div class="st-road" id="tiers" role="img"></div>
+  <section class="s2" data-tab="stats" aria-labelledby="race-h">
+    <div class="s2-head"><div><span class="s2-lab">Platform race</span><h2 id="race-h">Who pays Joe</h2></div></div>
+    <div class="s2-race" id="race"></div>
+  </section>
+
+  <section class="s2" data-tab="stats" aria-labelledby="curve-h">
+    <div class="s2-head"><div><span class="s2-lab">End of each day</span><h2 id="curve-h">Joe's balance</h2></div></div>
+    <svg class="st-chart s2-chart" id="curve" viewBox="0 0 320 150" role="img" aria-label="Balance at the end of each day"></svg>
+    <div class="s2-evkey" id="curve-key"></div>
+  </section>
+
+  <section class="s2" data-tab="stats" aria-labelledby="tier-h">
+    <div class="s2-head"><div><span class="s2-lab">Pay per follower</span><h2 id="tier-h">Next level</h2></div><span class="s2-chip dark num" id="tier-prog">–</span></div>
+    <div class="st-road s2-road" id="tiers" role="img"></div>
+  </section>
+
+  <section class="s2 s2-rent" data-tab="stats" aria-labelledby="rent-h">
+    <div class="s2-head"><div><span class="s2-lab" id="rent-due">Rent</span><h2 id="rent-h">Rent</h2></div><span class="s2-pill" id="rent-pill"></span></div>
+    <div class="s2-bar"><i id="rent-bar"></i></div>
+    <p class="s2-note" id="rent-txt"></p>
   </section>
 
   <section class="panel" data-tab="vote" aria-labelledby="cd-h">
@@ -804,29 +903,43 @@ main .hm-crowd.gone{opacity:0;transform:scale(.6) translate(30%,-40%)}
     const up=new Date(D.updated);$('updated').textContent=`Updated ${up.toLocaleDateString('en-GB',{...tz,day:'numeric',month:'short'})}, ${timeOf(up)} CET`;
     $('next').textContent='Next update in about an hour';
 
-    // stats (Umbau 22.11.)
+    // stats v2 (05.12.2026)
     let fTot=0,lTot=0;Object.keys(PLAT).forEach(k=>{fTot+=D.followers[k]||0;lTot+=D.likes[k]||0});
     const rent=D.rent.amount,saved=Math.max(0,bal),left=Math.max(0,rent-saved),daysLeft=Math.max(1,D.rent.dueDay-D.day);
-    $('rent-day').textContent=`Day ${D.day} of ${D.rent.dueDay}`;
-    $('ring-saved').textContent='$'+Math.floor(saved).toLocaleString('en-US');$('ring-of').textContent='of $'+rent.toLocaleString('en-US');
-    requestAnimationFrame(()=>{$('ring-val').style.strokeDasharray=`${Math.min(1,saved/rent)*314.16} 315`});
-    $('rent-left').textContent='$'+Math.ceil(left).toLocaleString('en-US');$('rent-days').textContent=daysLeft;
-    const EVC={bad:'#e5484d',good:'#1f9d5c',twist:'#7c5cff'},EVS=(D.story||[]).filter(s=>!s.upcoming&&s.event&&s.event.label).map(s=>({day:s.day,date:s.date,label:s.event.label,c:EVC[s.event.type]||EVC.bad}));
-    const evKey=id=>{const k=$(id);k.innerHTML='';EVS.forEach(e=>{const x=el('span','',`<i style="--ev:${e.c}"></i><b>Day ${e.day}</b> ${esc(e.label)}`);k.append(x)})};
-    const cal=$('rent-cal');cal.innerHTML='';for(let i=1;i<=D.rent.dueDay;i++){const e=EVS.find(x=>x.day===i),c=el('i',(i<D.day?'past':i===D.day?'today':i===D.rent.dueDay?'due':'')+(e?' ev':''));if(e)c.style.setProperty('--ev',e.c);cal.append(c)}
-    evKey('cal-key');
-    const perDay=left/daysLeft,curRate=(TIERS.filter(t=>fTot>=t[0]).pop()||TIERS[0])[1];
-    $('need-day').textContent=fmt(perDay);$('need-f').textContent=Math.ceil(perDay/curRate);$('need-l').textContent=Math.ceil(perDay/0.25).toLocaleString('en-US');
-    // race
+    const curRate=(TIERS.filter(t=>fTot>=t[0]).pop()||TIERS[0])[1];
+    // Geld im Video-Stil: kleines hochgestelltes $ und Cents
+    const money=(v,o={})=>{const a=Math.abs(v),d=Math.floor(a+1e-9),c=String(Math.round((a-d)*100)).padStart(2,'0');
+      const sg=o.sign?(v<0?'−':'+'):(v<0?'−':'');return `<span class="m">${sg?`<span class="sg">${sg}</span>`:''}<sup>$</sup>${d.toLocaleString('en-US')}${o.cents===false?'':`<sup class="c">${c}</sup>`}</span>`};
     const earn={};tx.forEach(x=>{if(x.platform)earn[x.platform]=(earn[x.platform]||0)+x.amt});
     const fans=Object.values(earn).reduce((s,v)=>s+v,0);
+    const todayK=dayKey(new Date()),fansToday=tx.filter(x=>x.platform&&dayKey(new Date(x.t))===todayK).reduce((s,x)=>s+x.amt,0);
+    $('s2-day').textContent='Day '+D.day;$('s2-fan').innerHTML=money(fans);
+    const td=$('s2-today');td.hidden=!(fansToday>0);if(fansToday>0)td.textContent='+$'+Math.round(fansToday).toLocaleString('en-US')+' today';
+    $('s2-f').textContent=fTot.toLocaleString('en-US');$('s2-l').textContent=lTot.toLocaleString('en-US');$('s2-bal').innerHTML=money(bal,{cents:false});
+    // Challenge (D.challenge: {title, start, days, note, reward, result:'won'|'lost'}), nur sichtbar, solange sie läuft oder gerade endete
+    const CH=D.challenge,chBox=$('s2-ch');
+    if(CH&&CH.title&&D.day>=CH.start&&D.day<=CH.start+(CH.days||3)){
+      const n=CH.days||3,cd=Math.min(n,D.day-CH.start+1),res=CH.result;chBox.classList.remove('s2-off');
+      $('ch-h').textContent=CH.title;
+      const chip=$('ch-chip');chip.className='s2-chip'+(res==='won'?' won':res==='lost'?' lost':'');chip.textContent=res==='won'?'DONE ✓':res==='lost'?'FAILED':`DAY ${cd}/${n}`;
+      const seg=$('ch-seg');seg.style.setProperty('--n',n);seg.className='s2-seg'+(res?' '+res:'');seg.innerHTML=Array.from({length:n},()=>'<i></i>').join('');
+      let dl=chBox.querySelector('.s2-days');if(!dl){dl=el('div','s2-days');seg.after(dl)}dl.style.setProperty('--n',n);
+      dl.innerHTML=Array.from({length:n},(_,i)=>`<span class="${i===cd-1&&!res?'now':''}">DAY ${CH.start+i}</span>`).join('');
+      requestAnimationFrame(()=>requestAnimationFrame(()=>seg.querySelectorAll('i').forEach((x,i)=>x.classList.toggle('on',res?true:i<cd))));
+      $('ch-note').textContent=CH.note||'';const rw=$('ch-reward');rw.hidden=!CH.reward;rw.textContent=CH.reward||'';
+      chBox.setAttribute('aria-label',`Challenge: ${CH.title}, day ${cd} of ${n}`+(res?`, ${res==='won'?'done':'failed'}`:''));
+    }else chBox.classList.add('s2-off');
+    // Plattform-Rennen
     const order=Object.keys(PLAT).sort((a,b)=>(earn[b]||0)-(earn[a]||0)),top=Math.max(1,...order.map(k=>earn[k]||0));
     const BAR={youtube:'#ff2a2a',tiktok:'linear-gradient(90deg,#25f4ee,#fe2c55)',instagram:'linear-gradient(90deg,#f9a63a,#e1306c,#8a3ab9)'};
     const race=$('race');race.innerHTML='';
-    order.forEach((k,i)=>{const v=earn[k]||0,lane=el('div','st-lane',`<span class="ic ${k}" aria-hidden="true">${PLAT[k].ic}<span class="rk${i?'':' first'}">${i+1}</span></span><div><div class="st-track"><i style="background:${BAR[k]}"></i></div><div class="st-meta"><span>${ICONS.follow}${(D.followers[k]||0).toLocaleString('en-US')}</span><span>${ICONS.like}${(D.likes[k]||0).toLocaleString('en-US')}</span></div></div><span class="amt num">${fmt(v)}</span>`);
+    order.forEach((k,i)=>{const v=earn[k]||0,lane=el('div','s2-lane',`<span class="ic ${k}" aria-hidden="true">${PLAT[k].ic}<span class="rk${i?'':' first'}">${i+1}</span></span><div><div class="s2-trk"><i style="background:${BAR[k]}"></i></div><div class="s2-meta"><span>${ICONS.follow}${(D.followers[k]||0).toLocaleString('en-US')}</span><span>${ICONS.like}${(D.likes[k]||0).toLocaleString('en-US')}</span></div></div><span class="amt">${money(v,{cents:false})}</span>`);
       lane.setAttribute('aria-label',`${PLAT[k].name}: ${fmt(v)}`);race.append(lane);
-      requestAnimationFrame(()=>{lane.querySelector('.st-track i').style.width=Math.max(3,v/top*100)+'%'})});
-    // balance curve: end-of-day balance from the first entry until today
+      requestAnimationFrame(()=>{lane.querySelector('.s2-trk i').style.width=Math.max(3,v/top*100)+'%'})});
+    // Ereignisse (rot/grün/violett) für Kurve und Legende
+    const EVC={bad:'#E5484D',good:'#1F9D5C',twist:'#7C5CFF'},EVA=(D.story||[]).filter(s=>!s.upcoming&&s.event&&s.event.label),EVK=EVA.filter(s=>s.event.key),EVS=(EVK.length?EVK:EVA).slice(-4).map(s=>({day:s.day,date:s.date,label:s.event.label,c:EVC[s.event.type]||EVC.bad})); // nur maßgebliche Ereignisse (Nutzer 05.12.): event.key=true, höchstens 4
+    const evKey=id=>{const k=$(id);k.innerHTML='';EVS.forEach(e=>{const x=el('span','s2-ev',`<b>DAY ${e.day}</b>${esc(e.label)}`);x.style.setProperty('--ev',e.c);k.append(x)})};
+    // Kontoverlauf: Stand am Ende jedes Tages
     const asc=[...tx].reverse(),pts=[];let run=0,i2=0;
     if(asc.length){const d0=new Date(asc[0].t),endK=dayKey(new Date());let d=new Date(d0);
       for(let g=0;g<400;g++){const k=dayKey(d);while(i2<asc.length&&dayKey(new Date(asc[i2].t))<=k){run+=asc[i2].amt;i2++}
@@ -835,28 +948,36 @@ main .hm-crowd.gone{opacity:0;transform:scale(.6) translate(30%,-40%)}
     if(pts.length){const max=Math.max(10,...pts.map(p=>p.v)),n=pts.length,X=j=>n<2?W/2:L+j*(W-L-R)/(n-1),Y=v=>T+(H-T-B)*(1-Math.max(0,v)/max);
       const line=pts.map((p,j)=>`${X(j).toFixed(1)},${Y(p.v).toFixed(1)}`).join(' ');
       const every=Math.ceil(n/6),lblEvery=Math.ceil(n/4),cl=(x,w)=>Math.min(W-w/2,Math.max(w/2,x));
-      const pill=(p,j)=>{const t=fmt(p.v),w=t.length*7+16,x=cl(X(j),w),y=Y(p.v)-30,last=j===n-1;
-        return `<rect x="${(x-w/2).toFixed(1)}" y="${y.toFixed(1)}" width="${w}" height="22" rx="11" fill="${last?'#ffc94a':'#111522'}"/><text class="v${last?' last':''}" x="${x.toFixed(1)}" y="${(y+15).toFixed(1)}" text-anchor="middle">${t}</text>`};
+      const short=v=>'$'+(v>=1000?(v/1000).toFixed(v>=10000?0:1).replace(/\.0$/,'')+'K':Math.round(v).toLocaleString('en-US'));
+      const pill=(p,j)=>{const t=short(p.v),w=t.length*7.5+16,x=cl(X(j),w),y=Y(p.v)-30,last=j===n-1;
+        return `<rect x="${(x-w/2).toFixed(1)}" y="${y.toFixed(1)}" width="${w}" height="22" rx="11" fill="${last?'#FFC94A':'#1d2850'}" stroke="${last?'none':'rgba(255,255,255,.18)'}"/><text class="v${last?' last':''}" x="${x.toFixed(1)}" y="${(y+15).toFixed(1)}" text-anchor="middle">${t}</text>`};
       const dateL=(p,j)=>{const t=p.d.toLocaleDateString('en-GB',{...tz,day:'numeric',month:'short'});return `<text x="${cl(X(j),t.length*6+4).toFixed(1)}" y="${H-8}" text-anchor="middle">${t}</text>`};
       C.setAttribute('viewBox',`0 0 ${W} ${H}`);
-      C.innerHTML=`<defs><linearGradient id="area-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc94a" stop-opacity=".45"/><stop offset="1" stop-color="#ffc94a" stop-opacity="0"/></linearGradient></defs>`
-        +`<line x1="${L}" x2="${W-R}" y1="${H-B}" y2="${H-B}" stroke="var(--app-line)"/>`
+      C.innerHTML=`<defs><linearGradient id="area-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFC94A" stop-opacity=".35"/><stop offset="1" stop-color="#FFC94A" stop-opacity="0"/></linearGradient></defs>`
+        +`<line x1="${L}" x2="${W-R}" y1="${H-B}" y2="${H-B}" stroke="rgba(255,255,255,.14)"/>`
         +`<polygon points="${X(0)},${H-B} ${line} ${X(n-1)},${H-B}" fill="url(#area-g)"/>`
-        +`<polyline points="${line}" fill="none" stroke="#e0a21a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>`
-        +pts.map((p,j)=>`<line x1="${X(j)}" x2="${X(j)}" y1="${Y(p.v)}" y2="${H-B}" stroke="#e0a21a" stroke-opacity=".25" stroke-dasharray="3 3"/>`).join('')
-        +pts.map((p,j)=>{const e=EVS.find(x=>x.date===p.d.toLocaleDateString('en-GB',{...tz,day:'numeric',month:'short'}));return (e?`<circle cx="${X(j)}" cy="${Y(p.v)}" r="10" fill="${e.c}" fill-opacity=".18"/><circle cx="${X(j)}" cy="${Y(p.v)}" r="6" fill="${e.c}" stroke="#fff" stroke-width="2"/>`:`<circle cx="${X(j)}" cy="${Y(p.v)}" r="${j===n-1?6:4}" fill="${j===n-1?'#ffc94a':'#fff'}" stroke="#e0a21a" stroke-width="2.5"/>`)
+        +`<polyline points="${line}" fill="none" stroke="#FFC94A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>`
+        +pts.map((p,j)=>{const e=EVS.find(x=>x.date===p.d.toLocaleDateString('en-GB',{...tz,day:'numeric',month:'short'}));return (e?`<circle cx="${X(j)}" cy="${Y(p.v)}" r="10" fill="${e.c}" fill-opacity=".25"/><circle cx="${X(j)}" cy="${Y(p.v)}" r="5.5" fill="${e.c}" stroke="#0e1730" stroke-width="2"/>`:`<circle cx="${X(j)}" cy="${Y(p.v)}" r="${j===n-1?6:3.5}" fill="${j===n-1?'#FFC94A':'#0e1730'}" stroke="#FFC94A" stroke-width="2.5"/>`)
           +((j%every===0||j===n-1)?dateL(p,j):'')
           +((j===n-1||j%lblEvery===0)&&!(j<n-1&&p.v===0&&n>2)?pill(p,j):'')}).join('');
       C.setAttribute('aria-label','Balance at the end of each day: '+pts.map(p=>p.k+' '+fmt(p.v)).join(', ')+(EVS.length?'. Key events: '+EVS.map(e=>'Day '+e.day+' '+e.label).join(', '):''))}
     evKey('curve-key');
-    // tiers as a level road
+    // Stufen: Bezahlung pro Follower
     const tiers=$('tiers');let ti=0;while(ti+1<TIERS.length&&fTot>=TIERS[ti+1][0])ti++;
     const lab=['Start','100','1K','10K'],nx=TIERS[ti+1],from=TIERS[ti][0];
     const frac=nx?Math.min(1,(fTot-from)/(nx[0]-from)):0,pos=(ti+frac)/(TIERS.length-1);
     tiers.innerHTML=`<div class="st-road-trk"><i id="tier-bar"></i></div>`+TIERS.map(([,r],i)=>`<div class="st-node${i<ti?' done':i===ti?' on':''}"><span class="dot num">$${r}</span><small>${lab[i]}</small></div>`).join('');
     tiers.setAttribute('aria-label',`Now $${TIERS[ti][1]} per follower`+(nx?`, $${nx[1]} from ${nx[0].toLocaleString('en-US')} followers`:''));
+    $('tier-h').textContent=nx?`$${nx[1]} per follower at ${nx[0].toLocaleString('en-US')}`:`$${TIERS[ti][1]} per follower`;
     $('tier-prog').textContent=nx?`${fTot.toLocaleString('en-US')} / ${nx[0].toLocaleString('en-US')}`:fTot.toLocaleString('en-US');
     requestAnimationFrame(()=>{$('tier-bar').style.width=(pos*100)+'%'});
+    // Miete: nur Hintergrund (Sprint-Tempo seit 05.12.)
+    const due=new Date(D.rent.dueDate+'T12:00:00+01:00').toLocaleDateString('en-GB',{...tz,day:'numeric',month:'short'});
+    $('rent-due').textContent='Rent';$('rent-h').textContent='$'+rent.toLocaleString('en-US');
+    const rPill=$('rent-pill'),rBar=$('rent-bar'),ok=saved>=rent;
+    rPill.className='s2-pill '+(ok?'green':'dark');rPill.innerHTML=ok?'COVERED ✓':money(left,{cents:false})+' to go';
+    rBar.classList.toggle('ok',ok);requestAnimationFrame(()=>{rBar.style.width=Math.min(100,saved/rent*100)+'%'});
+    $('rent-txt').textContent=ok?`Joe already has the rent. ${daysLeft} days until it's due.`:`${daysLeft} days left to find the rest.`;
 
     // vote
     const V=D.vote;$('vote-day').textContent='Day '+V.day;$('vote-q').textContent=V.question;
