@@ -37,17 +37,24 @@
       "text" : "New faces soon – you decide who.",
       "title" : "Who's next?"
    },
-   "day" : 14,
+   "challenge" : {
+      "days" : 3,
+      "note" : "Duchess stays if she's happy for 3 days – her lawyer decides on Day 17.",
+      "reward" : "+$400 / MONTH",
+      "start" : 15,
+      "title" : "KEEP DUCHESS HAPPY"
+   },
+   "day" : 15,
    "followers" : {
       "instagram" : 50,
       "tiktok" : 86,
-      "youtube" : 609
+      "youtube" : 600
    },
    "interim" : false,
    "likes" : {
       "instagram" : 171,
-      "tiktok" : 132,
-      "youtube" : 1166
+      "tiktok" : 133,
+      "youtube" : 1158
    },
    "rent" : {
       "amount" : 900,
@@ -195,6 +202,18 @@
       {
          "date" : "5 Dec",
          "day" : 15,
+         "event" : {
+            "key" : true,
+            "label" : "CAT ROOMMATE",
+            "type" : "good"
+         },
+         "text" : "Your idea won (TikTok): the roommate is a millionaire cat that can talk. Meet Duchess – her late owner left her a fortune, and her lawyer pays $400 a month to whoever gives her a home, after a 3-day trial. She talks with buttons. Plus 76 of you followed in one morning: +$760. Then Duchess pressed a new button – \"Mine.\" – on Joe's bed. And the lawyer added: \"Oh. She has a brother.\"",
+         "title" : "Millionaire cat",
+         "video" : "https://www.youtube.com/watch?v=lJlqIGL8JCI"
+      },
+      {
+         "date" : "6 Dec",
+         "day" : 16,
          "text" : "Drops at 7 PM CET with the result of your vote.",
          "upcoming" : true
       }
@@ -1902,31 +1921,85 @@
          "n" : 185,
          "platform" : "youtube",
          "t" : "2026-12-05T12:09:00+01:00"
+      },
+      {
+         "amt" : -90,
+         "kind" : "unfollow",
+         "n" : 9,
+         "platform" : "youtube",
+         "t" : "2026-12-05T19:27:00+01:00"
+      },
+      {
+         "amt" : -2,
+         "kind" : "unlike",
+         "n" : 8,
+         "platform" : "youtube",
+         "t" : "2026-12-05T19:27:00+01:00"
+      },
+      {
+         "amt" : 0.25,
+         "kind" : "like",
+         "n" : 1,
+         "platform" : "tiktok",
+         "t" : "2026-12-05T19:27:00+01:00"
+      },
+      {
+         "amt" : -21.4,
+         "icon" : "food",
+         "kind" : "cost",
+         "sub" : "Day 15 · rice, eggs, veggies, bread",
+         "t" : "2026-12-05T19:00:00+01:00",
+         "title" : "Groceries"
+      },
+      {
+         "amt" : -4.75,
+         "icon" : "food",
+         "kind" : "cost",
+         "sub" : "Day 15 · corner deli",
+         "t" : "2026-12-05T19:00:00+01:00",
+         "title" : "Coffee"
+      },
+      {
+         "amt" : -18.5,
+         "icon" : "shop",
+         "kind" : "cost",
+         "sub" : "Day 15 · Duchess moved in",
+         "t" : "2026-12-05T19:00:00+01:00",
+         "title" : "Cat food & litter"
+      },
+      {
+         "amt" : -12,
+         "icon" : "home",
+         "kind" : "cost",
+         "sub" : "Day 15 · weekly wash",
+         "t" : "2026-12-05T19:00:00+01:00",
+         "title" : "Laundromat"
+      },
+      {
+         "amt" : -350,
+         "icon" : "health",
+         "kind" : "cost",
+         "sub" : "Day 15 · December · self-employed now",
+         "t" : "2026-12-05T19:00:00+01:00",
+         "title" : "Health insurance"
       }
    ],
-   "updated" : "2026-12-05T18:09:00+01:00",
+   "updated" : "2026-12-05T19:27:00+01:00",
    "vote" : {
-      "closes" : "2026-12-05T12:00:00+01:00",
-      "day" : 14,
+      "closes" : "2026-12-06T12:00:00+01:00",
+      "day" : 15,
       "options" : [
          {
-            "key" : "ROOMMATE",
-            "note" : "+$400 a month · you pick who",
-            "title" : "A stranger moves in"
+            "key" : "GIVE",
+            "note" : "Duchess is happy",
+            "title" : "Joe sleeps on the couch"
          },
          {
-            "key" : "BOSS",
-            "note" : "With his rent money",
-            "title" : "Buy a used food cart"
+            "key" : "KEEP",
+            "note" : "Risky – it's a 3-day trial",
+            "title" : "Joe keeps his bed"
          }
       ],
-      "question" : "After Monday Joe has $1,852 – $900 of it is rent. What does he do?",
-      "result" : {
-         "at" : "2026-12-05T12:50:00+01:00",
-         "likes" : 0,
-         "own" : true,
-         "platform" : "tiktok",
-         "text" : "roomate and the roomate is a cat thats a millionaire and can talk"
-      }
+      "question" : "Duchess the millionaire cat wants Joe's bed. What does Joe do?"
    }
 }
