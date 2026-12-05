@@ -562,17 +562,110 @@ main .hm-crowd.gone{opacity:0;transform:scale(.6) translate(30%,-40%)}
 .s2-lane .amt{font-size:19px;font-weight:800}
 .s2-pill,.s2-chip{font-weight:800;font-size:13px;letter-spacing:.04em}
 .s2-ev{font-size:11px;font-weight:800}
+/* ---- Bank v2 (05.12.2026) ---- */
+.s2{min-width:0}
+.bk{text-align:left;display:grid;justify-items:start;gap:0}
+.bk-top{display:flex;justify-content:space-between;align-items:center;width:100%}
+.bk-live{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:800;letter-spacing:.16em;color:#fff;background:rgba(229,72,77,.85);padding:6px 10px;border-radius:999px}
+.bk-live i{width:7px;height:7px;border-radius:50%;background:#fff;animation:pulse 1.6s ease-in-out infinite}
+.bk-bal-l{margin-top:16px;font-size:14px;font-weight:600;color:rgba(255,255,255,.72)}
+.bk .s2-big{margin-top:6px}
+.bk #delta{margin-top:14px}
+.bk-sum{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%;margin-top:16px}
+.bk-sum div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:12px;display:grid;gap:6px}
+.bk-sum div>span{font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.72)}
+.bk-sum b{font-size:22px;font-weight:800;color:#fff}
+.bk-filters{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -20px 14px;padding:0 20px}
+.bk-filters::-webkit-scrollbar{display:none}
+.bk-filters button{all:unset;box-sizing:border-box;cursor:pointer;flex:none;padding:8px 13px;border-radius:999px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.05);color:rgba(255,255,255,.8);font-size:13px;font-weight:700;transition:background .18s,color .18s}
+.bk-filters button.on{background:var(--gold);border-color:var(--gold);color:#1A1408}
+.bk-filters button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.bk-feed{display:grid;gap:10px}
+.bk-ep{border:1px solid rgba(255,255,255,.14);border-radius:20px;background:rgba(255,255,255,.04);overflow:hidden}
+.bk-ep-h{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:44px minmax(0,1fr) auto 20px;gap:12px;align-items:center;width:100%;padding:10px 12px 10px 10px}
+.bk-ep-h:focus-visible{outline:2px solid var(--gold);outline-offset:-2px;border-radius:20px}
+.bk-cov{position:relative;width:44px;height:68px;border-radius:10px;overflow:hidden;background:linear-gradient(160deg,#1b2445,#0b1022)}
+.bk-cov img{width:100%;height:100%;object-fit:cover;display:block}
+.bk-cplay{position:absolute;left:50%;top:50%;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;background:rgba(255,201,74,.95);display:grid;place-items:center;box-shadow:0 4px 12px rgba(0,0,0,.4)}.bk-cplay svg{width:12px;height:12px;fill:#1A1408;margin-left:2px}
+.bk-ep-t{min-width:0;display:grid;gap:3px}
+.bk-ep-t small{font-size:10.5px;font-weight:800;letter-spacing:.14em;color:var(--gold)}
+.bk-ep-t b{font-size:15px;font-weight:800;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bk-ep-t i{font-style:normal;font-size:12.5px;font-weight:600;color:rgba(255,255,255,.65)}
+.bk-net{font-size:16px;font-weight:800;color:#fff;text-align:right}
+.bk-chev{width:20px;height:20px;fill:none;stroke:rgba(255,255,255,.6);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
+.bk-ep.open .bk-chev{transform:rotate(180deg)}
+.bk-rows{display:none;padding:0 8px 8px;gap:6px}
+.bk-ep.open .bk-rows{display:grid}
+.bk-tx{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:38px minmax(0,1fr) auto;gap:12px;align-items:center;padding:9px 10px;border-radius:14px;background:rgba(255,255,255,.05);transition:background .15s,transform .15s}
+.bk-tx:hover,.bk-tx:focus-visible{background:rgba(255,201,74,.12)}
+.bk-tx:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+.bk-tx:active{transform:scale(.98)}
+.bk-tx .ic,.bk-sic{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;color:#fff;font-weight:800;font-size:12px;position:relative}
+.bk-tx .ic svg,.bk-sic svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.bk-tx .ic .pb,.bk-sic .pb{position:absolute;right:-5px;bottom:-5px;min-width:18px;height:18px;padding:0 3px;box-sizing:border-box;border-radius:6px;background:#fff;color:#111522;font-size:8px;font-weight:800;line-height:18px;text-align:center;box-shadow:0 0 0 2px #0e1730}
+.bk-tx .t{min-width:0}
+.bk-tx b{display:block;font-size:14px;font-weight:700;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bk-tx small{display:block;font-size:12px;font-weight:500;color:rgba(255,255,255,.6);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bk-tx .amt{font-size:15px;font-weight:800;color:#fff;text-align:right}
+.bk-tx .amt.neg{color:rgba(255,255,255,.7)}
+.bk-tx .new{display:inline-block;margin-left:6px;padding:2px 6px;border-radius:6px;background:var(--gold);color:#1a1408;font-size:9px;font-weight:800;letter-spacing:.08em;vertical-align:2px}
+.bk-more{all:unset;cursor:pointer;justify-self:center;margin-top:4px;padding:10px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.14);color:#fff;font-size:13px;font-weight:700}
+.bk-foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:14px;font-size:12px;color:rgba(255,255,255,.55)}
+/* Detail-Blatt dunkel */
+body.bk-open .tabbar{visibility:hidden}
+.bk-sheet .vt-card{max-height:92vh;overflow-y:auto}
+.bk-sheet .vt-card{background:#0e1730;color:#fff;text-align:left;font-family:"SF Pro Display",-apple-system,BlinkMacSystemFont,"Inter",sans-serif;border:1px solid rgba(255,255,255,.14)}
+.bk-sheet .vt-x{background:rgba(255,255,255,.08);color:#fff}
+.bk-s-top{display:flex;align-items:center;gap:12px}
+.bk-sic{width:52px;height:52px;border-radius:16px}.bk-sic svg{width:26px;height:26px}
+.bk-s-kind{display:inline-block;padding:5px 10px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.12em;color:#FFF6E0;background:rgba(31,157,92,.85)}
+.bk-s-kind.out{background:rgba(229,72,77,.85)}
+.bk-s-amt{font-size:52px;font-weight:900;margin-top:14px;color:#fff;letter-spacing:-.02em}
+.bk-sheet h3{font-size:20px;font-weight:800;margin:6px 44px 0 0;color:#fff;text-align:left}
+.bk-sheet p{margin:6px 0 0;font-size:14px;line-height:1.45;color:rgba(255,255,255,.72);text-align:left}
+.bk-s-ep{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;align-items:center;margin-top:18px;padding:12px;border-radius:18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14)}
+.bk-s-ep .bk-cov{width:64px;height:100px;border-radius:12px}
+.bk-s-ep small{display:block;font-size:10.5px;font-weight:800;letter-spacing:.14em;color:var(--gold)}
+.bk-s-ep b{display:block;font-size:16px;font-weight:800;color:#fff;margin-top:4px}
+.bk-s-ep span{display:block;font-size:13px;color:rgba(255,255,255,.65);margin-top:4px}
+.bk-s-btns{display:grid;gap:8px;margin-top:14px}
+.bk-s-btns a,.bk-s-btns button,.bk-s-btns span{all:unset;box-sizing:border-box;cursor:pointer;display:flex;justify-content:center;align-items:center;gap:8px;padding:14px;border-radius:16px;font-size:15px;font-weight:800;text-align:center}
+.bk-s-btns .play{background:var(--gold);color:#1A1408}.bk-s-btns .play svg{width:18px;height:18px;fill:#1A1408}
+.bk-s-btns .ghost{border:1px solid rgba(255,255,255,.18);color:#fff}
+.bk-s-btns .wait{background:rgba(255,255,255,.08);color:rgba(255,255,255,.75);cursor:default}
+.bk-s-rows{display:grid;gap:6px;margin-top:14px}
+.bk-s-rows div{display:flex;justify-content:space-between;font-size:14px;color:rgba(255,255,255,.8)}.bk-s-rows b{color:#fff}
+@media (prefers-reduced-motion:reduce){.bk-live i{animation:none}.bk-tx,.bk-chev{transition:none}}
+/* Filter in einer Zeile, Beträge schlicht (Nutzer 05.12.) */
+.bk-filters{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;overflow:visible;margin:0 0 14px;padding:0}
+.bk-filters button{display:flex;justify-content:center;align-items:center;padding:0;height:38px;font-size:13px;text-align:center}
+.bk-filters .ic{width:24px;height:24px;border-radius:7px;display:grid;place-items:center;color:#fff;font-size:9px;font-weight:800}
+.bk-filters button.on .ic{box-shadow:0 0 0 2px #1A1408}
+.m{display:inline;font-variant-numeric:tabular-nums;white-space:nowrap}
+/* Kopfzeile v2 (05.12.) */
+.tb{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:2px 2px 0}
+.tb-brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font:800 17px/1 "SF Pro Display",-apple-system,BlinkMacSystemFont,"Inter",sans-serif;letter-spacing:-.01em}
+.tb-brand img{width:36px;height:36px;border-radius:50%;box-shadow:0 0 0 2px rgba(255,201,74,.7)}
+.tb-brand b{color:var(--gold);font-weight:800}
+.tb-day{padding:7px 12px;border-radius:999px;background:var(--gold);color:#1A1408;font:900 12px/1 "SF Pro Display",-apple-system,BlinkMacSystemFont,"Inter",sans-serif;letter-spacing:.1em}
+/* Stats = Publikum (05.12.) */
+.s2-crowd{margin:4px 0 0!important;font-size:15px!important;font-weight:700!important;color:#fff!important}
+.s2-hero .s2-pill{margin-top:12px}
+.s2-lane .amt{display:grid;justify-items:end;gap:3px}.s2-unit{font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.6)}
+/* Ziel-Leiste Bank (05.12.) */
+.bk-goal{width:100%;margin-top:16px;padding-top:16px;border-top:1px solid rgba(255,255,255,.14);display:grid;gap:10px}
+.bk-goal-t{display:grid;gap:6px}.bk-goal-t b{font-size:20px;font-weight:800;color:#fff}
+.bk-goal-f{display:flex;justify-content:space-between;font-size:13px;font-weight:700;color:rgba(255,255,255,.75)}
+.bk-goal .s2-note{margin:0}
 </style>
 
 <main class="wrap">
   <span class="draft" id="draft" hidden>Draft · interim numbers</span>
 
-  <header class="hero" data-tab="money stats vote story">
-    <img class="avatar" src="joe.jpg" alt="Joe, a cartoon guy with curly hair in a dark hoodie" width="84" height="84">
-    <div>
-      <h1>Joe Has <span>No Dough</span></h1>
-      <p>You are his income. You make his choices. Every number on this page is real.</p>
-    </div>
+  <!-- Kopfzeile v2 (05.12.2026): schmale App-Leiste statt altem Kopf, auf allen Reitern außer Start -->
+  <header class="tb" data-tab="money stats vote story">
+    <a class="tb-brand" href="#home" aria-label="Joe Has No Dough – home"><img src="cast/joe.jpg?v=2" alt="" width="36" height="36"><span>Joe Has <b>No Dough</b></span></a>
+    <span class="tb-day" id="tb-day">DAY –</span>
   </header>
 
   <header class="hm-hero" data-tab="home">
@@ -660,34 +753,64 @@ main .hm-crowd.gone{opacity:0;transform:scale(.6) translate(30%,-40%)}
     </div>
   </section>
 
-  <section class="bank skeleton" id="bank" data-tab="money" aria-labelledby="bal-h">
-    <div class="bank-pad">
-      <div class="bank-top">
-        <span class="bank-name"><b aria-hidden="true">J</b>JOE'S BANK</span>
-        <span class="live"><i aria-hidden="true"></i>Live</span>
-      </div>
-      <div class="bal-label" id="bal-h">Balance</div>
-      <div class="bal num" id="balance">$00.00</div>
-      <span class="bal-delta" id="delta" hidden></span>
+  <!-- Bank v2 (05.12.2026): Video-Stil, nach Folgen gruppiert, jede Buchung antippbar -> Folge/Video -->
+  <section class="s2 bk" id="bank" data-tab="money" aria-labelledby="bal-h">
+    <div class="bk-top"><span class="s2-lab">Joe's bank</span><span class="bk-live"><i aria-hidden="true"></i>LIVE</span></div>
+    <div class="bk-bal-l" id="bal-h">Balance</div>
+    <div class="s2-big" id="balance">–</div>
+    <span class="s2-pill green" id="delta" hidden></span>
+    <div class="bk-sum">
+      <div><span>Money in</span><b id="bk-in">–</b></div>
+      <div><span>Money out</span><b id="bk-out">–</b></div>
     </div>
-    <div class="feed-head"><h3>Transactions</h3><span id="tx-count">Loading…</span></div>
-    <div class="feed" id="feed" tabindex="0" aria-label="Transaction timeline, newest first">
-      <div class="tx"><span></span><span>Loading</span><span></span></div>
-      <div class="tx"><span></span><span>Loading</span><span></span></div>
+    <div class="bk-goal s2-off" id="bk-goal">
+      <div class="bk-goal-t"><span class="s2-lab">Next goal</span><b id="goal-h">–</b></div>
+      <div class="s2-bar"><i id="goal-bar"></i></div>
+      <div class="bk-goal-f"><span id="goal-have">–</span><span id="goal-left">–</span></div>
+      <p class="s2-note" id="goal-note"></p>
     </div>
-    <div class="bank-foot"><span id="updated">Updating…</span><span id="next"></span></div>
   </section>
+
+  <section class="s2" data-tab="money" aria-labelledby="curve-h">
+    <div class="s2-head"><div><span class="s2-lab">End of each day</span><h2 id="curve-h">Joe's balance</h2></div></div>
+    <svg class="st-chart s2-chart" id="curve" viewBox="0 0 320 150" role="img" aria-label="Balance at the end of each day"></svg>
+    <div class="s2-evkey" id="curve-key"></div>
+  </section>
+
+  <section class="s2 s2-rent" data-tab="money" aria-labelledby="rent-h">
+    <div class="s2-head"><div><span class="s2-lab" id="rent-due">Rent</span><h2 id="rent-h">Rent</h2></div><span class="s2-pill" id="rent-pill"></span></div>
+    <div class="s2-bar"><i id="rent-bar"></i></div>
+    <p class="s2-note" id="rent-txt"></p>
+  </section>
+
+  <section class="s2 bk-list" data-tab="money" aria-labelledby="tx-h">
+    <div class="s2-head"><div><span class="s2-lab">Tap any entry</span><h2 id="tx-h">Where the money came from</h2></div></div>
+    <div class="bk-filters" id="bk-filters" role="group" aria-label="Filter transactions">
+      <button type="button" data-f="all" class="on">All</button><button type="button" data-f="in">In</button><button type="button" data-f="out">Out</button><button type="button" data-f="youtube" aria-label="YouTube"><span class="ic youtube">YT</span></button><button type="button" data-f="tiktok" aria-label="TikTok"><span class="ic tiktok">TT</span></button><button type="button" data-f="instagram" aria-label="Instagram"><span class="ic instagram">IG</span></button>
+    </div>
+    <div class="bk-feed" id="feed" aria-live="polite"><p class="s2-note">Loading…</p></div>
+    <div class="bk-foot"><span id="updated">Updating…</span><span id="next"></span></div>
+    <span class="sr" id="tx-count"></span>
+  </section>
+
+  <div class="vt-sheet bk-sheet" id="bk-sheet" hidden>
+    <div class="vt-back" data-close></div>
+    <div class="vt-card" role="dialog" aria-modal="true" aria-labelledby="bk-s-h">
+      <button type="button" class="vt-x" data-close aria-label="Close">×</button>
+      <div id="bk-s-body"></div>
+    </div>
+  </div>
 
   <!-- Stats v2 (05.12.2026): dunkler Video-Stil wie die Einblendungen (joe/design.tsx) -->
   <section class="s2 s2-hero" data-tab="stats" aria-labelledby="s2-h">
-    <div class="s2-lab" id="s2-h">You paid Joe · <span id="s2-day">Day 1</span></div>
-    <div class="s2-big" id="s2-fan">$0</div>
+    <div class="s2-lab" id="s2-h">Joe's crowd · <span id="s2-day">Day 1</span></div>
+    <div class="s2-big num" id="s2-fan">–</div>
+    <p class="s2-note s2-crowd">people call the shots for Joe</p>
     <span class="s2-pill green" id="s2-today" hidden></span>
-    <p class="s2-note">Every follow and like turns into real money for Joe.</p>
     <div class="s2-kpis">
-      <div><b class="num" id="s2-f">–</b><span>followers</span></div>
       <div><b class="num" id="s2-l">–</b><span>likes</span></div>
-      <div><b class="num" id="s2-bal">–</b><span>balance</span></div>
+      <div><b class="num" id="s2-f">–</b><span>platforms</span></div>
+      <div><b class="num" id="s2-bal">–</b><span>per fan</span></div>
     </div>
   </section>
 
@@ -701,26 +824,16 @@ main .hm-crowd.gone{opacity:0;transform:scale(.6) translate(30%,-40%)}
   </section>
 
   <section class="s2" data-tab="stats" aria-labelledby="race-h">
-    <div class="s2-head"><div><span class="s2-lab">Platform race</span><h2 id="race-h">Who pays Joe</h2></div></div>
+    <div class="s2-head"><div><span class="s2-lab">Platform race</span><h2 id="race-h">Where Joe's crowd is</h2></div></div>
     <div class="s2-race" id="race"></div>
   </section>
 
-  <section class="s2" data-tab="stats" aria-labelledby="curve-h">
-    <div class="s2-head"><div><span class="s2-lab">End of each day</span><h2 id="curve-h">Joe's balance</h2></div></div>
-    <svg class="st-chart s2-chart" id="curve" viewBox="0 0 320 150" role="img" aria-label="Balance at the end of each day"></svg>
-    <div class="s2-evkey" id="curve-key"></div>
-  </section>
 
   <section class="s2" data-tab="stats" aria-labelledby="tier-h">
     <div class="s2-head"><div><span class="s2-lab">Pay per follower</span><h2 id="tier-h">Next level</h2></div><span class="s2-chip dark num" id="tier-prog">–</span></div>
     <div class="st-road s2-road" id="tiers" role="img"></div>
   </section>
 
-  <section class="s2 s2-rent" data-tab="stats" aria-labelledby="rent-h">
-    <div class="s2-head"><div><span class="s2-lab" id="rent-due">Rent</span><h2 id="rent-h">Rent</h2></div><span class="s2-pill" id="rent-pill"></span></div>
-    <div class="s2-bar"><i id="rent-bar"></i></div>
-    <p class="s2-note" id="rent-txt"></p>
-  </section>
 
   <section class="panel" data-tab="vote" aria-labelledby="cd-h">
     <div class="panel-head"><h2 id="cd-h">Voting closes in</h2><span class="eyebrow" id="vote-day">Day 1</span></div>
@@ -883,39 +996,95 @@ main .hm-crowd.gone{opacity:0;transform:scale(.6) translate(30%,-40%)}
   }
 
   function render(D){
-    $('bank').classList.remove('skeleton');
     $('draft').hidden=!D.interim;
     const tx=[...D.tx].sort((a,b)=>new Date(b.t)-new Date(a.t));
     const bal=tx.reduce((s,x)=>s+x.amt,0);
-    $('balance').textContent=fmt(bal);
-    // change since the last update (all entries with the newest timestamp)
+    // Bank v2 (05.12.2026)
+    $('tb-day').textContent='DAY '+D.day;
+    const bm=(v,o={})=>{const a=Math.abs(v),sg=o.sign?(v<0?'−':v>0?'+':''):(v<0?'−':''); // schlicht (Nutzer 05.12.: kein hochgestelltes $/Cent)
+      return `<span class="m">${sg}$${a.toLocaleString('en-US',o.cents===false?{maximumFractionDigits:0}:{minimumFractionDigits:2,maximumFractionDigits:2})}</span>`};
+    $('balance').innerHTML=bm(bal);
     const newest=tx.length?tx[0].t:null,lastBatch=tx.filter(x=>x.t===newest),delta=lastBatch.reduce((s,x)=>s+x.amt,0);
-    if(newest&&tx.length>1){const d=$('delta');d.hidden=false;d.classList.toggle('neg',delta<0);d.textContent=`${delta>=0?'▲':'▼'} ${fmt(delta)} at ${timeOf(new Date(newest))}`}
-    // "new since your last visit" (per viewer, only a convenience)
+    if(newest&&tx.length>1){const dl=$('delta');dl.hidden=false;dl.className='s2-pill '+(delta<0?'red':'green');dl.textContent=`${delta>=0?'+':'−'}$${Math.abs(delta).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})} at ${timeOf(new Date(newest))}`}
+    const tIn=tx.filter(x=>x.amt>0).reduce((s,x)=>s+x.amt,0),tOut=tx.filter(x=>x.amt<0).reduce((s,x)=>s+x.amt,0);
+    $('bk-in').innerHTML=bm(tIn,{cents:false});$('bk-out').innerHTML=bm(tOut,{cents:false});
+    // langes Ziel (D.goal: {label, amount, note}), z. B. Eigenkapital für die Wohnung ab DAY 17
+    const G=D.goal,gb=$('bk-goal');
+    if(G&&G.amount){gb.classList.remove('s2-off');const have=Math.max(0,bal),f=Math.min(1,have/G.amount);
+      $('goal-h').textContent=`${G.label} $${G.amount.toLocaleString('en-US')}`;
+      $('goal-have').textContent=`$${Math.floor(have).toLocaleString('en-US')} saved`;
+      $('goal-left').textContent=have>=G.amount?'Reached ✓':`$${Math.ceil(G.amount-have).toLocaleString('en-US')} to go`;
+      $('goal-note').textContent=G.note||'';requestAnimationFrame(()=>{$('goal-bar').style.width=(f*100)+'%'})}
+    else gb.classList.add('s2-off');
     let seen=0;try{seen=+localStorage.getItem('joe_seen')||0}catch(e){}
-    const feed=$('feed');feed.innerHTML='';let cur='';
-    tx.forEach(x=>{const d=new Date(x.t),k=dayKey(d);if(k!==cur){cur=k;feed.append(el('div','day-h',esc(dayLabel(d))))}
-      const v=txView(x),isNew=seen&&d.getTime()>seen;
-      const row=el('div','tx',`<span class="ic ${v.cls}" aria-hidden="true">${v.ic}</span><span class="t"><b>${esc(v.title)}${isNew?'<span class="new">NEW</span>':''}</b><small>${esc(v.sub)} · ${timeOf(d)}</small></span><span class="amt ${x.amt<0?'neg':x.amt===0?'zero':''}">${x.amt>=0?'+':''}${fmt(x.amt)}</span>`);
-      feed.append(row)});
+    // Folge zu jeder Buchung: die letzte Folge, die zum Zeitpunkt der Buchung schon draußen war (19:00 CET am Folgen-Tag)
+    const MON={Jan:0,Feb:1,Mar:2,Apr:3,May:4,Jun:5,Jul:6,Aug:7,Sep:8,Oct:9,Nov:10,Dec:11},upY=new Date(D.updated),
+      relOf=st=>{const [dd,mm]=String(st.date).split(' '),m=MON[mm];let y=upY.getFullYear();if(m>upY.getMonth()+1)y--;return Date.UTC(y,m,+dd,18,0,0)};
+    const EPS=(D.story||[]).filter(st=>!st.upcoming).map(st=>({...st,rel:relOf(st)})).sort((a,b)=>a.rel-b.rel);
+    const epFor=x=>{const t=new Date(x.t).getTime();let e=EPS[0];for(const p of EPS)if(p.rel<=t)e=p;return e};
+    const covOf=st=>st.cover||`covers/day-${String(st.day).padStart(2,'0')}.jpg`;
+    const CHEV='<svg class="bk-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>',PLAYI='<svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg>';
+    const PLN={youtube:'YouTube',tiktok:'TikTok',instagram:'Instagram'};
+    const explain=(x,ep)=>{const p=PLN[x.platform];
+      if(x.kind==='follow')return `${x.n} ${x.n===1?'person':'people'} followed Joe on ${p} after Day ${ep.day}. Every new follower pays Joe $${x.rate}.`;
+      if(x.kind==='like')return `${x.n} like${x.n===1?'':'s'} on ${p}. Every like pays Joe $0.25.`;
+      if(x.kind==='unfollow')return `${x.n} ${x.n===1?'person':'people'} unfollowed on ${p}. That money goes back – we show it honestly.`;
+      if(x.kind==='unlike')return `${x.n} like${x.n===1?' was':'s were'} removed on ${p}, so Joe loses $0.25 each.`;
+      if(x.kind==='open')return 'Day 1: Joe starts with $0. From here on, you are his income.';
+      if(x.title==='Tax reserve')return 'Creators pay tax on what they earn. Every Sunday Joe puts 30% of his fan income aside.';
+      return x.amt<0?`Joe paid this on Day ${ep.day}.`:`Joe earned this on Day ${ep.day}.`};
+    const bkSheet=$('bk-sheet'),body=$('bk-s-body');let bkLast=null;
+    const closeBk=()=>{bkSheet.classList.remove('open');document.body.classList.remove('bk-open');setTimeout(()=>{bkSheet.hidden=true;if(bkLast)bkLast.focus()},220)};
+    bkSheet.querySelectorAll('[data-close]').forEach(b=>b.onclick=closeBk);
+    bkSheet.onkeydown=e=>{if(e.key==='Escape')closeBk()};
+    const toStory=day=>{closeBk();location.hash='story';setTimeout(()=>{const it=[...document.querySelectorAll('.sy-item')].find(b=>(b.querySelector('.sy-d')||{}).textContent?.startsWith('DAY '+day+' '));if(it){it.scrollIntoView({block:'center'});it.click()}},450)};
+    const epBox=ep=>`<div class="bk-s-ep"><span class="bk-cov"><img src="${esc(covOf(ep))}" alt="" onerror="this.remove()"></span><div><small>DAY ${ep.day} · ${esc(ep.date)}</small><b>${esc(ep.title||'Day '+ep.day)}</b><span>${esc((ep.text||'').slice(0,110))}${(ep.text||'').length>110?'…':''}</span></div></div>`
+      +`<div class="bk-s-btns">${ep.video?`<a class="play" href="${esc(ep.video)}" target="_blank" rel="noopener">${PLAYI}Watch Day ${ep.day}</a>`:`<span class="wait">Video link coming soon</span>`}<button type="button" class="ghost" data-story="${ep.day}">Read Day ${ep.day} in the story</button></div>`;
+    const openBk=(html,btn)=>{bkLast=btn;body.innerHTML=html;bkSheet.hidden=false;document.body.classList.add('bk-open');requestAnimationFrame(()=>bkSheet.classList.add('open'));
+      const sb=body.querySelector('[data-story]');if(sb)sb.onclick=()=>toStory(+sb.dataset.story);bkSheet.querySelector('.vt-x').focus()};
+    const openTx=(x,btn)=>{const ep=epFor(x),v=txView(x),d=new Date(x.t);
+      openBk(`<div class="bk-s-top"><span class="bk-sic ic ${v.cls}" aria-hidden="true">${v.ic}</span><span class="bk-s-kind${x.amt<0?' out':''}">${x.amt<0?'MONEY OUT':'MONEY IN'}</span></div>`
+        +`<div class="bk-s-amt">${bm(x.amt,{sign:x.amt!==0})}</div><h3 id="bk-s-h">${esc(v.title)}</h3><p>${esc(v.sub)} · ${esc(dayLabel(d))}, ${timeOf(d)} CET</p><p>${esc(explain(x,ep))}</p>`+epBox(ep),btn)};
+    const openEp=(ep,rows,btn)=>{const inn=rows.filter(x=>x.amt>0).reduce((s,x)=>s+x.amt,0),out=rows.filter(x=>x.amt<0).reduce((s,x)=>s+x.amt,0);
+      openBk(`<span class="s2-lab">Episode</span><h3 id="bk-s-h">Day ${ep.day}: what it did to Joe's money</h3><div class="bk-s-rows"><div><span>Money in</span><b>${bm(inn)}</b></div><div><span>Money out</span><b>${bm(out)}</b></div><div><span>Net</span><b>${bm(inn+out,{sign:true})}</b></div></div>`+epBox(ep),btn)};
+    let filt='all',shown=4;
+    const pass=x=>filt==='all'||(filt==='in'?x.amt>0:filt==='out'?x.amt<0:x.platform===filt);
+    function drawFeed(){const feed=$('feed');feed.innerHTML='';
+      const groups=[];tx.filter(pass).forEach(x=>{const ep=epFor(x);let g=groups.find(q=>q.ep===ep);if(!g){g={ep,rows:[]};groups.push(g)}g.rows.push(x)});
+      groups.sort((a,b)=>b.ep.rel-a.ep.rel);
+      if(!groups.length){feed.append(el('p','s2-note','Nothing here yet.'));return}
+      groups.slice(0,shown).forEach((g,gi)=>{const ep=g.ep,net=g.rows.reduce((s,x)=>s+x.amt,0),box=el('div','bk-ep'+(gi===0?' open':''));
+        const h=el('button','bk-ep-h',`<span class="bk-cov" title="Episode and video"><img src="${esc(covOf(ep))}" alt="" loading="lazy" onerror="this.remove()"><span class="bk-cplay">${PLAYI}</span></span><span class="bk-ep-t"><small>DAY ${ep.day} · ${esc(ep.date)}</small><b>${esc(ep.title||'Day '+ep.day)}</b><i>${g.rows.length} entr${g.rows.length===1?'y':'ies'}</i></span><span class="bk-net">${bm(net,{sign:true,cents:false})}</span>${CHEV}`);
+        h.setAttribute('aria-expanded',gi===0?'true':'false');
+        h.onclick=e=>{if(e.target.closest('.bk-cov'))return openEp(ep,g.rows,h);const o=box.classList.toggle('open');h.setAttribute('aria-expanded',o)};
+        const rows=el('div','bk-rows');
+        g.rows.forEach(x=>{const v=txView(x),d=new Date(x.t),isNew=seen&&d.getTime()>seen;
+          const r=el('button','bk-tx',`<span class="ic ${v.cls}" aria-hidden="true">${v.ic}</span><span class="t"><b>${esc(v.title)}${isNew?'<span class="new">NEW</span>':''}</b><small>${esc(v.sub)} · ${timeOf(d)}</small></span><span class="amt${x.amt<0?' neg':''}">${x.amt>0?'+':x.amt<0?'−':''}$${Math.abs(x.amt).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}</span>`);
+          r.setAttribute('aria-label',`${v.title}, ${fmt(x.amt)}, Day ${ep.day}. Opens details`);r.onclick=()=>openTx(x,r);rows.append(r)});
+        box.append(h,rows);feed.append(box)});
+      if(groups.length>shown){const m=el('button','bk-more',`Show older days (${groups.length-shown})`);m.type='button';m.onclick=()=>{shown=groups.length;drawFeed()};feed.append(m)}}
+    $('bk-filters').querySelectorAll('button').forEach(b=>b.onclick=()=>{filt=b.dataset.f;$('bk-filters').querySelectorAll('button').forEach(q=>q.classList.toggle('on',q===b));drawFeed()});
+    drawFeed();
     try{localStorage.setItem('joe_seen',String(Date.now()))}catch(e){}
     $('tx-count').textContent=`${tx.length} entries`;
     const up=new Date(D.updated);$('updated').textContent=`Updated ${up.toLocaleDateString('en-GB',{...tz,day:'numeric',month:'short'})}, ${timeOf(up)} CET`;
-    $('next').textContent='Next update in about an hour';
+    $('next').textContent='Next update in about 3 hours';
 
     // stats v2 (05.12.2026)
     let fTot=0,lTot=0;Object.keys(PLAT).forEach(k=>{fTot+=D.followers[k]||0;lTot+=D.likes[k]||0});
     const rent=D.rent.amount,saved=Math.max(0,bal),left=Math.max(0,rent-saved),daysLeft=Math.max(1,D.rent.dueDay-D.day);
     const curRate=(TIERS.filter(t=>fTot>=t[0]).pop()||TIERS[0])[1];
     // Geld im Video-Stil: kleines hochgestelltes $ und Cents
-    const money=(v,o={})=>{const a=Math.abs(v),d=Math.floor(a+1e-9),c=String(Math.round((a-d)*100)).padStart(2,'0');
-      const sg=o.sign?(v<0?'−':'+'):(v<0?'−':'');return `<span class="m">${sg?`<span class="sg">${sg}</span>`:''}<sup>$</sup>${d.toLocaleString('en-US')}${o.cents===false?'':`<sup class="c">${c}</sup>`}</span>`};
+    const money=(v,o={})=>{const a=Math.abs(v),sg=o.sign?(v<0?'−':v>0?'+':''):(v<0?'−':''); // schlicht (Nutzer 05.12.: kein hochgestelltes $/Cent)
+      return `<span class="m">${sg}$${a.toLocaleString('en-US',o.cents===false?{maximumFractionDigits:0}:{minimumFractionDigits:2,maximumFractionDigits:2})}</span>`};
     const earn={};tx.forEach(x=>{if(x.platform)earn[x.platform]=(earn[x.platform]||0)+x.amt});
     const fans=Object.values(earn).reduce((s,v)=>s+v,0);
     const todayK=dayKey(new Date()),fansToday=tx.filter(x=>x.platform&&dayKey(new Date(x.t))===todayK).reduce((s,x)=>s+x.amt,0);
-    $('s2-day').textContent='Day '+D.day;$('s2-fan').innerHTML=money(fans);
-    const td=$('s2-today');td.hidden=!(fansToday>0);if(fansToday>0)td.textContent='+$'+Math.round(fansToday).toLocaleString('en-US')+' today';
-    $('s2-f').textContent=fTot.toLocaleString('en-US');$('s2-l').textContent=lTot.toLocaleString('en-US');$('s2-bal').innerHTML=money(bal,{cents:false});
+    // Stats = Publikum und Spiel, Geld steht nur im Bank-Reiter (Nutzer 05.12.: keine doppelten Inhalte)
+    $('s2-day').textContent='Day '+D.day;$('s2-fan').textContent=fTot.toLocaleString('en-US');
+    const newToday=tx.filter(x=>dayKey(new Date(x.t))===todayK&&(x.kind==='follow'||x.kind==='unfollow')).reduce((s,x)=>s+(x.kind==='follow'?1:-1)*(x.n||0),0);
+    const td=$('s2-today');td.hidden=!(newToday>0);if(newToday>0)td.textContent='+'+newToday+' joined today';
+    $('s2-l').textContent=lTot.toLocaleString('en-US');$('s2-f').textContent=Object.keys(PLAT).filter(k=>(D.followers[k]||0)>0).length;$('s2-bal').textContent='$'+curRate;
     // Challenge (D.challenge: {title, start, days, note, reward, result:'won'|'lost'}), nur sichtbar, solange sie läuft oder gerade endete
     const CH=D.challenge,chBox=$('s2-ch');
     if(CH&&CH.title&&D.day>=CH.start&&D.day<=CH.start+(CH.days||3)){
@@ -930,11 +1099,11 @@ main .hm-crowd.gone{opacity:0;transform:scale(.6) translate(30%,-40%)}
       chBox.setAttribute('aria-label',`Challenge: ${CH.title}, day ${cd} of ${n}`+(res?`, ${res==='won'?'done':'failed'}`:''));
     }else chBox.classList.add('s2-off');
     // Plattform-Rennen
-    const order=Object.keys(PLAT).sort((a,b)=>(earn[b]||0)-(earn[a]||0)),top=Math.max(1,...order.map(k=>earn[k]||0));
+    const FOL=k=>D.followers[k]||0,order=Object.keys(PLAT).sort((a,b)=>FOL(b)-FOL(a)),top=Math.max(1,...order.map(FOL));
     const BAR={youtube:'#ff2a2a',tiktok:'linear-gradient(90deg,#25f4ee,#fe2c55)',instagram:'linear-gradient(90deg,#f9a63a,#e1306c,#8a3ab9)'};
     const race=$('race');race.innerHTML='';
-    order.forEach((k,i)=>{const v=earn[k]||0,lane=el('div','s2-lane',`<span class="ic ${k}" aria-hidden="true">${PLAT[k].ic}<span class="rk${i?'':' first'}">${i+1}</span></span><div><div class="s2-trk"><i style="background:${BAR[k]}"></i></div><div class="s2-meta"><span>${ICONS.follow}${(D.followers[k]||0).toLocaleString('en-US')}</span><span>${ICONS.like}${(D.likes[k]||0).toLocaleString('en-US')}</span></div></div><span class="amt">${money(v,{cents:false})}</span>`);
-      lane.setAttribute('aria-label',`${PLAT[k].name}: ${fmt(v)}`);race.append(lane);
+    order.forEach((k,i)=>{const v=FOL(k),lane=el('div','s2-lane',`<span class="ic ${k}" aria-hidden="true">${PLAT[k].ic}<span class="rk${i?'':' first'}">${i+1}</span></span><div><div class="s2-trk"><i style="background:${BAR[k]}"></i></div><div class="s2-meta"><span>${ICONS.like}${(D.likes[k]||0).toLocaleString("en-US")} likes</span></div></div><span class="amt">${v.toLocaleString('en-US')}<small class="s2-unit">followers</small></span>`);
+      lane.setAttribute('aria-label',`${PLAT[k].name}: ${v} followers`);race.append(lane);
       requestAnimationFrame(()=>{lane.querySelector('.s2-trk i').style.width=Math.max(3,v/top*100)+'%'})});
     // Ereignisse (rot/grün/violett) für Kurve und Legende
     const EVC={bad:'#E5484D',good:'#1F9D5C',twist:'#7C5CFF'},EVA=(D.story||[]).filter(s=>!s.upcoming&&s.event&&s.event.label),EVK=EVA.filter(s=>s.event.key),EVS=(EVK.length?EVK:EVA).slice(-4).map(s=>({day:s.day,date:s.date,label:s.event.label,c:EVC[s.event.type]||EVC.bad})); // nur maßgebliche Ereignisse (Nutzer 05.12.): event.key=true, höchstens 4
@@ -1036,15 +1205,16 @@ main .hm-crowd.gone{opacity:0;transform:scale(.6) translate(30%,-40%)}
       sy.addEventListener('click',e=>{if(e.target.closest('[data-close]'))closeSy()});
       document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!sy.hidden)closeSy()});
       $('sy-s-img').addEventListener('error',e=>{e.target.closest('.sy-hero').classList.add('noimg')})}
+    const KEYEV=(D.story||[]).some(x=>x.event&&x.event.key),isKeyEv=e=>!!(e&&e.label&&(!KEYEV||e.key)); // Story: nur maßgebliche Ereignisse farbig (Nutzer 05.12.)
     const openSy=(s,btn)=>{syLast=btn;const h=$('sy-s-img');h.closest('.sy-hero').classList.remove('noimg');h.src=cov(s);
-      $('sy-s-d').textContent=`Day ${s.day} · ${s.date}`;$('sy-s-h').textContent=s.title||`Day ${s.day}`;{const w=$('sy-s-ev');w.innerHTML='';if(s.event&&s.event.label){const x=document.createElement('span');x.className='sy-ev';x.style.setProperty('--ev',{good:'#1f9d5c',twist:'#7c5cff'}[s.event.type]||'#e5484d');x.textContent=s.event.label;w.append(x)}}$('sy-s-p').textContent=s.text;
+      $('sy-s-d').textContent=`Day ${s.day} · ${s.date}`;$('sy-s-h').textContent=s.title||`Day ${s.day}`;{const w=$('sy-s-ev');w.innerHTML='';if(isKeyEv(s.event)){const x=document.createElement('span');x.className='sy-ev';x.style.setProperty('--ev',{good:'#1f9d5c',twist:'#7c5cff'}[s.event.type]||'#e5484d');x.textContent=s.event.label;w.append(x)}}$('sy-s-p').textContent=s.text;
       $('sy-yt').href=s.video||'https://www.youtube.com/@joehasnodough';
       sy.hidden=false;requestAnimationFrame(()=>sy.classList.add('open'));sy.querySelector('.vt-plat').focus()};
     window.__joeEp=openSy;
     const relNext=V&&V.nextAt?new Date(V.nextAt).getTime():(V?new Date(V.closes).getTime()+7*36e5:0);
     D.story.forEach((s,i)=>{const last=i===D.story.length-1;
       if(s.upcoming){const c=el('div','sy-item next',`<span class="sy-node" aria-hidden="true"></span><div class="sy-c"><span class="sy-cover q" aria-hidden="true">?</span><span class="sy-txt"><span class="sy-d">DAY ${s.day} · ${esc(s.date)}</span><b>Coming next</b><small>${esc(s.text)}</small><span class="sy-soon" data-at="${relNext}"></span></span></div>`);st.append(c);return}
-      const ev=s.event&&s.event.label?s.event:null,evc=ev?' ev ev-'+(['good','twist'].includes(ev.type)?ev.type:'bad'):'',evb=ev?`<span class="sy-ev">${esc(ev.label)}</span>`:'';
+      const ev=isKeyEv(s.event)?s.event:null,evc=ev?' ev ev-'+(['good','twist'].includes(ev.type)?ev.type:'bad'):'',evb=ev?`<span class="sy-ev">${esc(ev.label)}</span>`:'';
       const b=el('button','sy-item'+evc,`<span class="sy-node${last||D.story[i+1]&&D.story[i+1].upcoming?' now':''}" aria-hidden="true"></span><span class="sy-c"><span class="sy-cover"><img src="${esc(cov(s))}" alt="" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="sy-play">${PLAY}</span></span><span class="sy-txt"><span class="sy-d">DAY ${s.day} · ${esc(s.date)}</span>${evb}<b>${esc(s.title||'Day '+s.day)}</b><small>${esc(s.text)}</small></span><span class="vt-arrow" aria-hidden="true">→</span></span>`);
       b.type='button';b.setAttribute('aria-label',`Day ${s.day}${ev?' ('+ev.label+')':''}: watch`);b.addEventListener('click',()=>openSy(s,b));st.append(b)});
     (function soon(){document.querySelectorAll('.sy-soon').forEach(x=>{const ms=+x.dataset.at-Date.now();
@@ -1119,7 +1289,7 @@ main .hm-crowd.gone{opacity:0;transform:scale(.6) translate(30%,-40%)}
   }
 
   fetch('data.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(render)
-    .catch(()=>{$('tx-count').textContent='Could not load the latest numbers. Reload the page in a moment.';$('bank').classList.remove('skeleton')});
+    .catch(()=>{$('tx-count').textContent='Could not load the latest numbers. Reload the page in a moment.'});
 })();
 </script>
 
