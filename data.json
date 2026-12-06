@@ -48,13 +48,13 @@
    "followers" : {
       "instagram" : 50,
       "tiktok" : 86,
-      "youtube" : 600
+      "youtube" : 597
    },
    "interim" : false,
    "likes" : {
       "instagram" : 171,
-      "tiktok" : 133,
-      "youtube" : 1158
+      "tiktok" : 134,
+      "youtube" : 1156
    },
    "rent" : {
       "amount" : 900,
@@ -1982,9 +1982,30 @@
          "sub" : "Day 15 · December · self-employed now",
          "t" : "2026-12-05T19:00:00+01:00",
          "title" : "Health insurance"
+      },
+      {
+         "amt" : -30,
+         "kind" : "unfollow",
+         "n" : 3,
+         "platform" : "youtube",
+         "t" : "2026-12-06T02:06:00+01:00"
+      },
+      {
+         "amt" : -0.5,
+         "kind" : "unlike",
+         "n" : 2,
+         "platform" : "youtube",
+         "t" : "2026-12-06T02:06:00+01:00"
+      },
+      {
+         "amt" : 0.25,
+         "kind" : "like",
+         "n" : 1,
+         "platform" : "tiktok",
+         "t" : "2026-12-06T02:06:00+01:00"
       }
    ],
-   "updated" : "2026-12-05T19:27:00+01:00",
+   "updated" : "2026-12-06T02:06:00+01:00",
    "vote" : {
       "closes" : "2026-12-06T12:00:00+01:00",
       "day" : 15,
