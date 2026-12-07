@@ -48,13 +48,13 @@
    "followers" : {
       "instagram" : 50,
       "tiktok" : 86,
-      "youtube" : 580
+      "youtube" : 579
    },
    "interim" : false,
    "likes" : {
       "instagram" : 171,
-      "tiktok" : 134,
-      "youtube" : 1144
+      "tiktok" : 135,
+      "youtube" : 1143
    },
    "rent" : {
       "amount" : 900,
@@ -2075,9 +2075,30 @@
          "sub" : "Day 16 · for the couch",
          "t" : "2026-12-07T19:45:00+01:00",
          "title" : "Blanket"
+      },
+      {
+         "amt" : -10,
+         "kind" : "unfollow",
+         "n" : 1,
+         "platform" : "youtube",
+         "t" : "2026-12-08T00:27:00+01:00"
+      },
+      {
+         "amt" : -0.25,
+         "kind" : "unlike",
+         "n" : 1,
+         "platform" : "youtube",
+         "t" : "2026-12-08T00:27:00+01:00"
+      },
+      {
+         "amt" : 0.25,
+         "kind" : "like",
+         "n" : 1,
+         "platform" : "tiktok",
+         "t" : "2026-12-08T00:27:00+01:00"
       }
    ],
-   "updated" : "2026-12-07T19:26:00+01:00",
+   "updated" : "2026-12-08T00:27:00+01:00",
    "vote" : {
       "closes" : "2026-12-08T12:00:00+01:00",
       "day" : 16,
