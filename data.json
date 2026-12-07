@@ -44,7 +44,7 @@
       "start" : 15,
       "title" : "KEEP DUCHESS HAPPY"
    },
-   "day" : 15,
+   "day" : 16,
    "followers" : {
       "instagram" : 50,
       "tiktok" : 86,
@@ -212,8 +212,18 @@
          "video" : "https://www.youtube.com/watch?v=lJlqIGL8JCI"
       },
       {
-         "date" : "6 Dec",
+         "date" : "7 Dec",
          "day" : 16,
+         "event" : {
+            "label" : "HER BROTHER",
+            "type" : "twist"
+         },
+         "text" : "No one voted KEEP, so the rule said GIVE: Duchess got the bed, Joe the couch. At 5 AM she pressed FOOD. Twice. Then MINE – on the couch. At noon Joe paid $4,500: the apartment deal is done. Then the lawyer came back with a second cat – her brother, same fortune, another $400 a month. Duchess pressed one button: NO.",
+         "title" : "Her brother"
+      },
+      {
+         "date" : "8 Dec",
+         "day" : 17,
          "text" : "Drops at 7 PM CET with the result of your vote.",
          "upcoming" : true
       }
@@ -2033,24 +2043,56 @@
          "n" : 1,
          "platform" : "youtube",
          "t" : "2026-12-07T08:37:00+01:00"
+      },
+      {
+         "amt" : -4500,
+         "icon" : "home",
+         "kind" : "cost",
+         "sub" : "Day 16 · rent-to-own, paid at noon",
+         "t" : "2026-12-07T12:00:00+01:00",
+         "title" : "Apartment deal"
+      },
+      {
+         "amt" : -16.4,
+         "icon" : "food",
+         "kind" : "cost",
+         "sub" : "Day 16 · pasta, eggs, apples",
+         "t" : "2026-12-07T19:45:00+01:00",
+         "title" : "Groceries"
+      },
+      {
+         "amt" : -4.5,
+         "icon" : "food",
+         "kind" : "cost",
+         "sub" : "Day 16 · after a night on the couch",
+         "t" : "2026-12-07T19:45:00+01:00",
+         "title" : "Coffee"
+      },
+      {
+         "amt" : -24,
+         "icon" : "shop",
+         "kind" : "cost",
+         "sub" : "Day 16 · for the couch",
+         "t" : "2026-12-07T19:45:00+01:00",
+         "title" : "Blanket"
       }
    ],
-   "updated" : "2026-12-07T08:37:00+01:00",
+   "updated" : "2026-12-07T19:26:00+01:00",
    "vote" : {
-      "closes" : "2026-12-06T12:00:00+01:00",
-      "day" : 15,
+      "closes" : "2026-12-08T12:00:00+01:00",
+      "day" : 16,
       "options" : [
          {
-            "key" : "GIVE",
-            "note" : "Duchess is happy",
-            "title" : "Joe sleeps on the couch"
+            "key" : "TWO",
+            "note" : "Double money, double chaos",
+            "title" : "Two cats"
          },
          {
-            "key" : "KEEP",
-            "note" : "Risky – it's a 3-day trial",
-            "title" : "Joe keeps his bed"
+            "key" : "ONE",
+            "note" : "Keep the peace",
+            "title" : "Just Duchess"
          }
       ],
-      "question" : "Duchess the millionaire cat wants Joe's bed. What does Joe do?"
+      "question" : "Duchess's brother wants to move in too. What does Joe do?"
    }
 }
