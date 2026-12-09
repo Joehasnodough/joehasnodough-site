@@ -44,11 +44,16 @@
       "start" : 15,
       "title" : "KEEP DUCHESS HAPPY"
    },
-   "day" : 16,
+   "day" : 17,
    "followers" : {
       "instagram" : 50,
       "tiktok" : 86,
       "youtube" : 579
+   },
+   "goal" : {
+      "amount" : 7000,
+      "label" : "Car",
+      "note" : "OLD $3,000 or SOLID $7,000 – your vote decides"
    },
    "interim" : false,
    "likes" : {
@@ -222,8 +227,18 @@
          "title" : "Her brother"
       },
       {
-         "date" : "8 Dec",
+         "date" : "9 Dec",
          "day" : 17,
+         "event" : {
+            "label" : "+$400/MO",
+            "type" : "good"
+         },
+         "text" : "Nobody voted, so the rule said ONE: just Duchess. Her brother went to a new home. Duchess pressed STAY – +$400 a month. The catch: a vet check every month, across town. Joe has no car. The bus left without him, the taxi cost $46. Now Joe needs a car.",
+         "title" : "She stayed"
+      },
+      {
+         "date" : "10 Dec",
+         "day" : 18,
          "text" : "Drops at 7 PM CET with the result of your vote.",
          "upcoming" : true
       }
@@ -2103,24 +2118,40 @@
          "n" : 1,
          "platform" : "tiktok",
          "t" : "2026-12-09T05:56:00+01:00"
+      },
+      {
+         "amt" : 400,
+         "icon" : "home",
+         "kind" : "earn",
+         "sub" : "Day 17 · trial passed, $400 every month",
+         "t" : "2026-12-09T19:00:00+01:00",
+         "title" : "Duchess's rent"
+      },
+      {
+         "amt" : -46,
+         "icon" : "health",
+         "kind" : "cost",
+         "sub" : "Day 17 · there and back",
+         "t" : "2026-12-09T19:00:00+01:00",
+         "title" : "Taxi to the vet"
       }
    ],
-   "updated" : "2026-12-09T05:56:00+01:00",
+   "updated" : "2026-12-09T19:26:00+01:00",
    "vote" : {
-      "closes" : "2026-12-08T12:00:00+01:00",
-      "day" : 16,
+      "closes" : "2026-12-10T12:00:00+01:00",
+      "day" : 17,
       "options" : [
          {
-            "key" : "TWO",
-            "note" : "Double money, double chaos",
-            "title" : "Two cats"
+            "key" : "OLD",
+            "note" : "Car in days, might break down",
+            "title" : "Old car · $3,000"
          },
          {
-            "key" : "ONE",
-            "note" : "Keep the peace",
-            "title" : "Just Duchess"
+            "key" : "SOLID",
+            "note" : "Runs for years, weeks of saving",
+            "title" : "Solid car · $7,000"
          }
       ],
-      "question" : "Duchess's brother wants to move in too. What does Joe do?"
+      "question" : "Joe needs a car for Duchess's vet trips. Which one?"
    }
 }
