@@ -58,8 +58,8 @@
    "interim" : false,
    "likes" : {
       "instagram" : 171,
-      "tiktok" : 139,
-      "youtube" : 1143
+      "tiktok" : 141,
+      "youtube" : 12
    },
    "rent" : {
       "amount" : 900,
@@ -2148,9 +2148,16 @@
          "n" : 3,
          "platform" : "tiktok",
          "t" : "2026-12-10T17:14:00+01:00"
+      },
+      {
+         "amt" : 0.5,
+         "kind" : "like",
+         "n" : 2,
+         "platform" : "tiktok",
+         "t" : "2026-12-13T19:26:00+01:00"
       }
    ],
-   "updated" : "2026-12-12T19:26:00+01:00",
+   "updated" : "2026-12-13T19:27:00+01:00",
    "vote" : {
       "closes" : "2026-12-10T12:00:00+01:00",
       "day" : 17,
