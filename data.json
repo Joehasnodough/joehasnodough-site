@@ -48,7 +48,7 @@
    "followers" : {
       "instagram" : 50,
       "tiktok" : 86,
-      "youtube" : 574
+      "youtube" : 575
    },
    "goal" : {
       "amount" : 7000,
@@ -2219,9 +2219,17 @@
          "n" : 2,
          "platform" : "youtube",
          "t" : "2026-12-26T03:09:00+01:00"
+      },
+      {
+         "amt" : 10,
+         "kind" : "follow",
+         "n" : 1,
+         "platform" : "youtube",
+         "rate" : 10,
+         "t" : "2026-12-27T06:09:00+01:00"
       }
    ],
-   "updated" : "2026-12-26T19:27:00+01:00",
+   "updated" : "2026-12-27T06:09:00+01:00",
    "vote" : {
       "closes" : "2026-12-10T12:00:00+01:00",
       "day" : 17,
