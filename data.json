@@ -48,7 +48,7 @@
    "followers" : {
       "instagram" : 50,
       "tiktok" : 86,
-      "youtube" : 575
+      "youtube" : 577
    },
    "goal" : {
       "amount" : 7000,
@@ -59,7 +59,7 @@
    "likes" : {
       "instagram" : 171,
       "tiktok" : 141,
-      "youtube" : 22
+      "youtube" : 33
    },
    "rent" : {
       "amount" : 900,
@@ -2227,9 +2227,24 @@
          "platform" : "youtube",
          "rate" : 10,
          "t" : "2026-12-27T06:09:00+01:00"
+      },
+      {
+         "amt" : 20,
+         "kind" : "follow",
+         "n" : 2,
+         "platform" : "youtube",
+         "rate" : 10,
+         "t" : "2026-12-27T19:27:00+01:00"
+      },
+      {
+         "amt" : 2.75,
+         "kind" : "like",
+         "n" : 11,
+         "platform" : "youtube",
+         "t" : "2026-12-27T19:27:00+01:00"
       }
    ],
-   "updated" : "2026-12-27T18:09:00+01:00",
+   "updated" : "2026-12-27T19:27:00+01:00",
    "vote" : {
       "closes" : "2026-12-10T12:00:00+01:00",
       "day" : 17,
